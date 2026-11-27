@@ -4309,3 +4309,15 @@ msgstr "Người dùng iPhone cần ở lại màn hình này để dùng chế 
 
 msgid "Could not save changes"
 msgstr "Không thể lưu thay đổi"
+
+msgid "Compás v1.6.2 changed how artists are grouped."
+msgstr "Compás v1.6.2 đã thay đổi cách nhóm nghệ sĩ."
+
+msgid "Library update needed"
+msgstr "Cần cập nhật thư viện"
+
+msgid "This version of Compás uses a newer library format."
+msgstr "Phiên bản Compás này dùng định dạng thư viện mới hơn."
+
+msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
+msgstr "Hãy cập nhật thư viện để áp dụng. Bạn có thể tiếp tục nghe nhạc trong khi cập nhật. Việc này có thể mất một lúc."

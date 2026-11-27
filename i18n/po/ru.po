@@ -4521,3 +4521,15 @@ msgstr "Владельцам iPhone нужно оставаться на это�
 
 msgid "Could not save changes"
 msgstr "Не удалось сохранить изменения"
+
+msgid "Compás v1.6.2 changed how artists are grouped."
+msgstr "В Compás v1.6.2 изменилась группировка исполнителей."
+
+msgid "Library update needed"
+msgstr "Требуется обновление библиотеки"
+
+msgid "This version of Compás uses a newer library format."
+msgstr "Эта версия Compás использует более новый формат библиотеки."
+
+msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
+msgstr "Обновите библиотеку, чтобы применить изменения. Во время обновления можно продолжать слушать музыку. Это может занять некоторое время."

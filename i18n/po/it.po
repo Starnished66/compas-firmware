@@ -4531,3 +4531,15 @@ msgstr "Chi usa un iPhone deve restare su questa schermata per usare la modalit�
 
 msgid "Could not save changes"
 msgstr "Impossibile salvare le modifiche"
+
+msgid "Compás v1.6.2 changed how artists are grouped."
+msgstr "Compás v1.6.2 ha cambiato il modo in cui gli artisti vengono raggruppati."
+
+msgid "Library update needed"
+msgstr "Aggiornamento della libreria necessario"
+
+msgid "This version of Compás uses a newer library format."
+msgstr "Questa versione di Compás usa un formato di libreria più recente."
+
+msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
+msgstr "Aggiorna la libreria per applicare la modifica. Puoi continuare ad ascoltare durante l'aggiornamento. Potrebbe volerci un po'."

@@ -4493,3 +4493,15 @@ msgstr "iPhonen käyttäjien on pysyttävä tässä näkymässä, jotta USB-DAC-
 
 msgid "Could not save changes"
 msgstr "Muutoksia ei voitu tallentaa"
+
+msgid "Compás v1.6.2 changed how artists are grouped."
+msgstr "Compás v1.6.2 muutti tapaa, jolla esittäjät ryhmitellään."
+
+msgid "Library update needed"
+msgstr "Kirjaston päivitys tarvitaan"
+
+msgid "This version of Compás uses a newer library format."
+msgstr "Tämä Compás-versio käyttää uudempaa kirjastomuotoa."
+
+msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
+msgstr "Päivitä kirjasto ottaaksesi muutoksen käyttöön. Voit jatkaa kuuntelua päivityksen aikana. Tämä voi kestää hetken."

@@ -4525,3 +4525,15 @@ msgstr "Guardando la base de datos de música"
 
 msgid "iPhone users must stay on this screen to use USB DAC mode with your %s."
 msgstr "Si usas un iPhone, quédate en esta pantalla para usar el modo DAC USB con tu %s."
+
+msgid "Compás v1.6.2 changed how artists are grouped."
+msgstr "Compás v1.6.2 cambió cómo se agrupan los artistas."
+
+msgid "Library update needed"
+msgstr "Actualización de la biblioteca necesaria"
+
+msgid "This version of Compás uses a newer library format."
+msgstr "Esta versión de Compás usa un formato de biblioteca más nuevo."
+
+msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
+msgstr "Actualiza la biblioteca para aplicarlo. Puedes seguir escuchando mientras se actualiza. Esto puede tardar un poco."

@@ -1247,7 +1247,7 @@ msgid "Library unavailable. Use Settings > Update Music Database to rebuild"
 msgstr "Bibliothek nicht verfügbar. Zum Neuaufbau: Einstellungen > Musikdatenbank aktualisieren"
 
 msgid "Library update failed. Check SD card and retry"
-msgstr "Bibliotheksaktualisierung fehlgeschlagen. SD-Karte prüfen und erneut versuchen"
+msgstr "Bibliotheks-Update fehlgeschlagen. SD-Karte prüfen und erneut versuchen"
 
 msgid "Some songs could not be read"
 msgstr "Einige Songs konnten nicht gelesen werden"
@@ -4479,3 +4479,15 @@ msgstr "iPhone-Nutzer müssen auf diesem Bildschirm bleiben, um den USB-DAC-Modu
 
 msgid "Could not save changes"
 msgstr "Änderungen konnten nicht gespeichert werden"
+
+msgid "Compás v1.6.2 changed how artists are grouped."
+msgstr "Compás v1.6.2 hat die Gruppierung der Interpreten geändert."
+
+msgid "Library update needed"
+msgstr "Bibliotheks-Update erforderlich"
+
+msgid "This version of Compás uses a newer library format."
+msgstr "Diese Version von Compás verwendet ein neueres Bibliotheksformat."
+
+msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
+msgstr "Aktualisiere die Bibliothek, um die Änderung anzuwenden. Du kannst während der Aktualisierung weiter Musik hören. Das kann eine Weile dauern."

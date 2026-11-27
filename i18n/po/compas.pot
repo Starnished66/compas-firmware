@@ -4364,3 +4364,15 @@ msgstr ""
 
 msgid "Could not save changes"
 msgstr ""
+
+msgid "Compás v1.6.2 changed how artists are grouped."
+msgstr ""
+
+msgid "Library update needed"
+msgstr ""
+
+msgid "This version of Compás uses a newer library format."
+msgstr ""
+
+msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
+msgstr ""
