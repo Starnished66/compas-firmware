@@ -4494,8 +4494,8 @@ msgstr "iPhonen käyttäjien on pysyttävä tässä näkymässä, jotta USB-DAC-
 msgid "Could not save changes"
 msgstr "Muutoksia ei voitu tallentaa"
 
-msgid "Compás v1.6.2 changed how artists are grouped."
-msgstr "Compás v1.6.2 muutti tapaa, jolla esittäjät ryhmitellään."
+msgid "Compás 1.6.2 changed how artists are grouped."
+msgstr "Compás 1.6.2 muutti tapaa, jolla esittäjät ryhmitellään."
 
 msgid "Library update needed"
 msgstr "Kirjaston päivitys tarvitaan"

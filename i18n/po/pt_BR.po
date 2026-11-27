@@ -4531,8 +4531,8 @@ msgstr "Quem usa iPhone precisa ficar nesta tela para usar o modo DAC USB com o 
 msgid "Could not save changes"
 msgstr "Não foi possível salvar as alterações"
 
-msgid "Compás v1.6.2 changed how artists are grouped."
-msgstr "O Compás v1.6.2 mudou a forma como os artistas são agrupados."
+msgid "Compás 1.6.2 changed how artists are grouped."
+msgstr "O Compás 1.6.2 mudou a forma como os artistas são agrupados."
 
 msgid "Library update needed"
 msgstr "Atualização da biblioteca necessária"

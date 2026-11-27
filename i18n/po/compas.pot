@@ -4365,7 +4365,7 @@ msgstr ""
 msgid "Could not save changes"
 msgstr ""
 
-msgid "Compás v1.6.2 changed how artists are grouped."
+msgid "Compás 1.6.2 changed how artists are grouped."
 msgstr ""
 
 msgid "Library update needed"

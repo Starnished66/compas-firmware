@@ -4480,8 +4480,8 @@ msgstr "iPhone-Nutzer müssen auf diesem Bildschirm bleiben, um den USB-DAC-Modu
 msgid "Could not save changes"
 msgstr "Änderungen konnten nicht gespeichert werden"
 
-msgid "Compás v1.6.2 changed how artists are grouped."
-msgstr "Compás v1.6.2 hat die Gruppierung der Interpreten geändert."
+msgid "Compás 1.6.2 changed how artists are grouped."
+msgstr "Compás 1.6.2 hat die Gruppierung der Interpreten geändert."
 
 msgid "Library update needed"
 msgstr "Bibliotheks-Update erforderlich"

@@ -4310,8 +4310,8 @@ msgstr "iPhone をお使いの場合、%s で USB DAC モードを使うには�
 msgid "Could not save changes"
 msgstr "変更を保存できませんでした"
 
-msgid "Compás v1.6.2 changed how artists are grouped."
-msgstr "Compás v1.6.2 でアーティストのグループ化方法が変わりました。"
+msgid "Compás 1.6.2 changed how artists are grouped."
+msgstr "Compás 1.6.2 でアーティストのグループ化方法が変わりました。"
 
 msgid "Library update needed"
 msgstr "ライブラリの更新が必要です"

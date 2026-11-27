@@ -4310,8 +4310,8 @@ msgstr "Người dùng iPhone cần ở lại màn hình này để dùng chế 
 msgid "Could not save changes"
 msgstr "Không thể lưu thay đổi"
 
-msgid "Compás v1.6.2 changed how artists are grouped."
-msgstr "Compás v1.6.2 đã thay đổi cách nhóm nghệ sĩ."
+msgid "Compás 1.6.2 changed how artists are grouped."
+msgstr "Compás 1.6.2 đã thay đổi cách nhóm nghệ sĩ."
 
 msgid "Library update needed"
 msgstr "Cần cập nhật thư viện"

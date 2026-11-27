@@ -4532,8 +4532,8 @@ msgstr "Les utilisateurs d'iPhone doivent rester sur cet écran pour utiliser le
 msgid "Could not save changes"
 msgstr "Impossible d'enregistrer les modifications"
 
-msgid "Compás v1.6.2 changed how artists are grouped."
-msgstr "Compás v1.6.2 a modifié le regroupement des artistes."
+msgid "Compás 1.6.2 changed how artists are grouped."
+msgstr "Compás 1.6.2 a modifié le regroupement des artistes."
 
 msgid "Library update needed"
 msgstr "Mise à jour de la bibliothèque nécessaire"

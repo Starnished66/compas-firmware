@@ -4568,8 +4568,8 @@ msgstr "iPhone 用户需停留在此界面，才能在 %s 上使用 USB DAC 模�
 msgid "Could not save changes"
 msgstr "无法保存更改"
 
-msgid "Compás v1.6.2 changed how artists are grouped."
-msgstr "Compás v1.6.2 更改了艺术家的分组方式。"
+msgid "Compás 1.6.2 changed how artists are grouped."
+msgstr "Compás 1.6.2 更改了艺术家的分组方式。"
 
 msgid "Library update needed"
 msgstr "需要更新媒体库"
