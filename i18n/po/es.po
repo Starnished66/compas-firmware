@@ -4230,8 +4230,17 @@ msgstr "Omitido por NOS"
 msgid "Filter"
 msgstr "Filtro"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Ocultar barra superior en reproductor/letras"
+msgid "Player top bar"
+msgstr "Barra superior del reproductor"
+
+msgid "Show"
+msgstr "Mostrar"
+
+msgid "Hide top bar"
+msgstr "Ocultar barra superior"
+
+msgid "Hide top bar and back button"
+msgstr "Ocultar barra superior y botón atrás"
 
 msgid "In-line remote"
 msgstr "Control en el cable"

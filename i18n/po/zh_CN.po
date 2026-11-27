@@ -4275,8 +4275,17 @@ msgstr "由 NOS 旁路"
 msgid "Filter"
 msgstr "滤波器"
 
-msgid "Hide player/lyrics top bar"
-msgstr "隐藏播放/歌词顶栏"
+msgid "Player top bar"
+msgstr "播放界面顶栏"
+
+msgid "Show"
+msgstr "显示"
+
+msgid "Hide top bar"
+msgstr "隐藏顶栏"
+
+msgid "Hide top bar and back button"
+msgstr "隐藏顶栏和返回按钮"
 
 msgid "In-line remote"
 msgstr "线控"

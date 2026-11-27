@@ -4202,8 +4202,17 @@ msgstr "Omzeild door NOS"
 msgid "Filter"
 msgstr "Filter"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Bovenbalk van speler/songteksten verbergen"
+msgid "Player top bar"
+msgstr "Bovenbalk van speler"
+
+msgid "Show"
+msgstr "Tonen"
+
+msgid "Hide top bar"
+msgstr "Bovenbalk verbergen"
+
+msgid "Hide top bar and back button"
+msgstr "Bovenbalk en terugknop verbergen"
 
 msgid "In-line remote"
 msgstr "Inline-afstandsbediening"

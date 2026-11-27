@@ -4190,8 +4190,17 @@ msgstr "Bei NOS umgangen"
 msgid "Filter"
 msgstr "Filter"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Obere Leiste im Player/Songtext ausblenden"
+msgid "Player top bar"
+msgstr "Obere Leiste im Player"
+
+msgid "Show"
+msgstr "Anzeigen"
+
+msgid "Hide top bar"
+msgstr "Obere Leiste ausblenden"
+
+msgid "Hide top bar and back button"
+msgstr "Obere Leiste und Zurück-Taste ausblenden"
 
 msgid "In-line remote"
 msgstr "Kabelgebundene Fernbedienung"

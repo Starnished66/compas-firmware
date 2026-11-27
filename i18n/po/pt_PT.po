@@ -4205,8 +4205,17 @@ msgstr "Ignorado pelo NOS"
 msgid "Filter"
 msgstr "Filtro"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Ocultar barra superior do leitor/letras"
+msgid "Player top bar"
+msgstr "Barra superior do leitor"
+
+msgid "Show"
+msgstr "Mostrar"
+
+msgid "Hide top bar"
+msgstr "Ocultar barra superior"
+
+msgid "Hide top bar and back button"
+msgstr "Ocultar barra superior e botão voltar"
 
 msgid "In-line remote"
 msgstr "Comando no cabo"

@@ -4017,8 +4017,17 @@ msgstr "Được NOS bỏ qua"
 msgid "Filter"
 msgstr "Bộ lọc"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Ẩn thanh trên cùng của trình phát/lời bài hát"
+msgid "Player top bar"
+msgstr "Thanh trên cùng của trình phát"
+
+msgid "Show"
+msgstr "Hiện"
+
+msgid "Hide top bar"
+msgstr "Ẩn thanh trên cùng"
+
+msgid "Hide top bar and back button"
+msgstr "Ẩn thanh trên cùng và nút quay lại"
 
 msgid "In-line remote"
 msgstr "Điều khiển trên dây"

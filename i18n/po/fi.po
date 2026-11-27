@@ -4204,8 +4204,17 @@ msgstr "NOS ohittaa"
 msgid "Filter"
 msgstr "Suodatin"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Piilota soittimen/sanoitusten yläpalkki"
+msgid "Player top bar"
+msgstr "Soittimen yläpalkki"
+
+msgid "Show"
+msgstr "Näytä"
+
+msgid "Hide top bar"
+msgstr "Piilota yläpalkki"
+
+msgid "Hide top bar and back button"
+msgstr "Piilota yläpalkki ja takaisin-painike"
 
 msgid "In-line remote"
 msgstr "Johdossa oleva kauko-ohjain"

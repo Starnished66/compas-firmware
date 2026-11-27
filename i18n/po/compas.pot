@@ -4376,3 +4376,15 @@ msgstr ""
 
 msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
 msgstr ""
+
+msgid "Player top bar"
+msgstr ""
+
+msgid "Show"
+msgstr ""
+
+msgid "Hide top bar"
+msgstr ""
+
+msgid "Hide top bar and back button"
+msgstr ""

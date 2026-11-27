@@ -4213,8 +4213,17 @@ msgstr "Обходиться NOS"
 msgid "Filter"
 msgstr "Фільтр"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Приховати верхню панель плеєра/текстів пісень"
+msgid "Player top bar"
+msgstr "Верхня панель плеєра"
+
+msgid "Show"
+msgstr "Показувати"
+
+msgid "Hide top bar"
+msgstr "Приховати верхню панель"
+
+msgid "Hide top bar and back button"
+msgstr "Приховати верхню панель і кнопку «Назад»"
 
 msgid "In-line remote"
 msgstr "Пульт на кабелі"

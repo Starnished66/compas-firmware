@@ -4242,8 +4242,17 @@ msgstr "Contourné par le NOS"
 msgid "Filter"
 msgstr "Filtre"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Masquer la barre du haut Lecteur/Paroles"
+msgid "Player top bar"
+msgstr "Barre du haut du lecteur"
+
+msgid "Show"
+msgstr "Afficher"
+
+msgid "Hide top bar"
+msgstr "Masquer la barre du haut"
+
+msgid "Hide top bar and back button"
+msgstr "Masquer la barre du haut et le bouton retour"
 
 msgid "In-line remote"
 msgstr "Télécommande filaire"

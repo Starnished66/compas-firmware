@@ -4017,8 +4017,17 @@ msgstr "NOSでバイパス"
 msgid "Filter"
 msgstr "フィルター"
 
-msgid "Hide player/lyrics top bar"
-msgstr "プレーヤー／歌詞のトップバーを隠す"
+msgid "Player top bar"
+msgstr "プレーヤーのトップバー"
+
+msgid "Show"
+msgstr "表示"
+
+msgid "Hide top bar"
+msgstr "トップバーを隠す"
+
+msgid "Hide top bar and back button"
+msgstr "トップバーと戻るボタンを隠す"
 
 msgid "In-line remote"
 msgstr "有線リモコン"

@@ -4242,8 +4242,17 @@ msgstr "Bypassato da NOS"
 msgid "Filter"
 msgstr "Filtro"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Nascondi barra superiore Player/Testi"
+msgid "Player top bar"
+msgstr "Barra superiore del player"
+
+msgid "Show"
+msgstr "Mostra"
+
+msgid "Hide top bar"
+msgstr "Nascondi barra superiore"
+
+msgid "Hide top bar and back button"
+msgstr "Nascondi barra superiore e pulsante Indietro"
 
 msgid "In-line remote"
 msgstr "Telecomando in linea"

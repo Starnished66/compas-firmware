@@ -4232,8 +4232,17 @@ msgstr "Обходится NOS"
 msgid "Filter"
 msgstr "Фильтр"
 
-msgid "Hide player/lyrics top bar"
-msgstr "Скрыть верхнюю панель проигрывателя/текста песен"
+msgid "Player top bar"
+msgstr "Верхняя панель проигрывателя"
+
+msgid "Show"
+msgstr "Показывать"
+
+msgid "Hide top bar"
+msgstr "Скрыть верхнюю панель"
+
+msgid "Hide top bar and back button"
+msgstr "Скрыть верхнюю панель и кнопку «Назад»"
 
 msgid "In-line remote"
 msgstr "ПДУ на проводе наушников"
