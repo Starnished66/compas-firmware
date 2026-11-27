@@ -13,13 +13,13 @@
     "note": "current staging-image-base r1.upt; supplies the kernel, the 23 rebuilt modules and the base-system layer"
   },
   "kernel": {
-    "xImage_sha256": "2105616e27468bb869f7cb5da6e615204c1a2cf83a586f07dd036b5f88394efd",
+    "xImage_sha256": "d2e256cbe624eaca36e4b837534dbb7b6eb545d4ff9844f45e532f89703cc3f4",
     "xImage_bytes": 3149888,
     "config_sha256": "02f4645490ba261c903ea19057507eef36389a9b17e644825ba5f5122642c572",
-    "system_map_sha256": "3975b9395fdc5555bb70ce077eb60dd5a3b3dd8cf89fcf1b30c43922d78465ea",
-    "vmlinux_sha256": "9204d9f16f0265c7e83fbe7e6e81eb7502ee544f991f92397ee1ec81fa5cfed1",
+    "system_map_sha256": "e244c1e2309383a727dcda7438aa1f16e5087edb62de0c5e8c42e1ad65e784dd",
+    "vmlinux_sha256": "e30b59aef9e3e4025909ed0f5ba32330ab63b20ab80334467ff77fc34571d719",
     "dtb_sha256": "8e99b1a2a0b18c18ba4bfd7240689c570a629e665147249ac2d2095974b33751",
-    "origin": "Comp\u00e1s build of the pinned hiby-custom-kernel source (firmware/kernel/upstream.json) with firmware/kernel/diagnostic-patches/compas-oops-code-alias.patch"
+    "origin": "Comp\u00e1s build of the pinned hiby-custom-kernel source (firmware/kernel/upstream.json) with firmware/kernel/diagnostic-patches/compas-oops-code-alias.patch and firmware/kernel/patches/compas-usb-uac-feedback-rate.patch (#244, built with the SDK gcc 7.2.0)"
   },
   "compas_modules": {
     "codec_cs43131.ko": "4a50e6091fd596146dce541a0b8808dcc65d5808cba069df439eb972ebe1d3cc",

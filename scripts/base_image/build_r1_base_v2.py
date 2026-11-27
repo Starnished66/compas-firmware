@@ -10,6 +10,8 @@ Inputs (all pinned by SHA-256 in firmware/r1_base_v2.json):
              axp2101_wake.ko is taken from that directory when present and pinned; otherwise from
              firmware/kernel/open-modules, so a null source commit needs no hand copy.
   --system-map the pinned System.map; the final module set is checked against it
+  --kernel   optional xImage that replaces the base's kernel (a kernel rebuilt after the staging base);
+             either way the kernel used must match the pinned "kernel" record
   --clean-binaries  directory (same layout as the rootfs) with the base-system layer binaries rebuilt
              without the builder's home path in them; each replaces the base's file of the same path
              and both hashes are pinned in "base_layer_clean_rebuilds"
@@ -286,7 +288,9 @@ def build(args, m: dict, work: pathlib.Path):
     pol = m["policy"]
     v2_root, _, v2_ota = unpack_upt(args.v2_upt, work / "v2")
     root, kernel, _ = unpack_upt(args.base_upt, work / "base")
-    require_pin(kernel, m["kernel"]["xImage_sha256"], "base kernel xImage")
+    if args.kernel is not None:
+        kernel = args.kernel
+    require_pin(kernel, m["kernel"]["xImage_sha256"], "kernel xImage")
     drivers = root / "module_driver"
     pinned = dict(m["compas_modules"])
     for name, want in pinned.items():
@@ -467,6 +471,11 @@ def package(root: pathlib.Path, kernel: pathlib.Path, compat: pathlib.Path, work
     (ota / "ota_v0.ok").write_text("")
     (iso / "ota_config.in").write_text("current_version=0\n")
     output.parent.mkdir(parents=True, exist_ok=True)
+    write_iso(iso, output)
+
+
+def write_iso(iso: pathlib.Path, output: pathlib.Path):
+    """Write the UPT (an ISO of iso/) and refuse one over the flash limit."""
     run("genisoimage", "-f", "-U", "-J", "-joliet-long", "-r", "-allow-lowercase", "-allow-multidot",
         "-o", output, iso, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     if output.stat().st_size > MAX_BYTES:
@@ -479,6 +488,7 @@ def main():
     ap.add_argument("--base-upt", required=True, type=pathlib.Path)
     ap.add_argument("--rebuilt-modules", required=True, type=pathlib.Path)
     ap.add_argument("--system-map", required=True, type=pathlib.Path)
+    ap.add_argument("--kernel", type=pathlib.Path, help="xImage that replaces the base's kernel")
     ap.add_argument("--clean-binaries", type=pathlib.Path,
                     help="rebuilt base-system layer binaries, laid out like the rootfs")
     ap.add_argument("--output", required=True, type=pathlib.Path)
