@@ -46,7 +46,7 @@
   "module_build": {
     "note": "cw2015, soc_aic and lcd_lg35583 are rebuilt from the reconstructed sources with the safety patch and the HiBy v2.0 fixes patch. axp2101_wake is archived from added_module_sources (the owner's fork, not the working tree) once its commit is set. While that commit is null, build_r1_v2_modules.py skips it and still rebuilds the three modules. build_r1_base_v2.py installs the open-modules .ko when the rebuild directory does not contain it.",
     "kernel_config_sha256": "02f4645490ba261c903ea19057507eef36389a9b17e644825ba5f5122642c572",
-    "system_map_sha256": "3975b9395fdc5555bb70ce077eb60dd5a3b3dd8cf89fcf1b30c43922d78465ea",
+    "system_map_sha256": "e244c1e2309383a727dcda7438aa1f16e5087edb62de0c5e8c42e1ad65e784dd",
     "toolchain": {
       "gcc": "7307398fa8fd0b6cba783c6e9dacf38eb6ae4a0452416f835666436a062564af",
       "as": "544bb988c61887e343d25df8925ae216d9a76814dabff082f671f349513ffdbb",
@@ -56,11 +56,11 @@
     "toolchain_note": "Ingenic Linux-Release5.1.4.1 GCC 7.2.0, SDK ingenic-linux-kernel4.4.94-x1600-v6.0-20240606, prebuilts/toolchains/mips-gcc720-glibc229",
     "patches": {
       "compas-reconstructed-drivers-safety.patch": "c4566a2061be9b87ab6caded1963cc46220894c5dd1d05ac40c400bfbbe7f8da",
-      "compas-reconstructed-drivers-v2-fixes.patch": "d683557af7411c7dfa9e5978980ab26f0788a8ef6471fcc49f196ffee0afeb2a"
+      "compas-reconstructed-drivers-v2-fixes.patch": "6d241520a87b524c481c420f395034264e5ee6aa14c7839a5944ad011099a350"
     },
     "modules": {
       "cw2015": "e7f6f2b49bcb417ff714fdd77611c97b4c055fe9c42cdf00de1890e640d50b0d",
-      "lcd_lg35583": "85e9d51a9350ca5e056a927a16ab36b6034cc153aa5eb0ad1438d6a228d38e14",
+      "lcd_lg35583": "c7b2cc340156c557cc83f9717a4d58e6da8a2907bb167ba88ffecfe8953a3896",
       "soc_aic": "ddf1e01075a5365f66d318cde4dcf9d076d8ea3224151776b4df15b78753da34"
     },
     "added_module_sources": {
@@ -194,7 +194,6 @@
   "policy": {
     "charge_voltage_limit": 4350,
     "charge_term_current": 70,
-    "bldo_work_voltage_uv": 2800000,
     "msc0_max_frequency_aic": 40000000,
     "msc0_probe": false
   }

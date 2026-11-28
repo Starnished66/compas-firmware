@@ -143,7 +143,7 @@ python3 scripts/base_image/build_r1_base_v2.py --v2-upt r1-2.0.upt --base-upt r1
 and replace the staging base's older builds of those three. They are built by
 `scripts/kernel/modules/build/build_r1_v2_modules.py` from the pinned hiby-custom-kernel commit with
 `compas-reconstructed-drivers-safety.patch` and then `compas-reconstructed-drivers-v2-fixes.patch`, against the
-recorded Compás kernel tree (`.config` `02f46454...`, `System.map` `3975b939...`) with the Ingenic GCC 7.2 of the SDK
+recorded Compás kernel tree (`.config` `02f46454...`, `System.map` `e244c1e2...`) with the Ingenic GCC 7.2 of the SDK
 archive named in `firmware/kernel/upstream.json` (`prebuilts/toolchains/mips-gcc720-glibc229`):
 
 ```sh
@@ -156,7 +156,7 @@ and undefined symbols against `System.map` and the other shipped modules. The ba
 the complete module set. The fixes: cw2015 (a displayed capacity cannot rise off the charger; the charger state is read
 before the capacity), soc_aic (no enable-count underflow, count reset at controller init, a start or stop is dropped
 when the stream is already started or stopped) and lcd_lg35583 (halt and power-off notifier, 300 ms hold-off before a
-power-on, vccio and vcc 5 ms power-on delays, display-off and sleep-in on power-off for the ST7701S, vcc off
+power-on, a 50 ms vccio power-on delay and a 5 ms vcc one, display-off and sleep-in on power-off for the ST7701S, vcc off
 50 ms before vccio).
 
 Every input is pinned by SHA-256 in `firmware/r1_base_v2.json`: HiBy's 2.0 UPT, the staging base `r1.upt`
@@ -177,8 +177,8 @@ and hash of every module and firmware file):
 
 * `axp2101.sh`: charging stays 4350 mV / 70 mA. `dcdc4_auto_x1600e_en_hn=1` is taken: it makes the PMIC identify the
   SoC (needed for the AIC units to be recognised at all) and leaves DCDC4 at 1.2 V on X1600E; an unreadable or
-  unknown ID also leaves 1.2 V. HiBy's bldo1/bldo2 change from 2.8 V to 3.0 V (the LCD supplies) is not taken: it is
-  not needed for the radio and X1600E keeps the voltage it has always run at.
+  unknown ID also leaves 1.2 V. HiBy's 3.0 V on bldo1/bldo2 (the LCD supplies) is kept: newer
+  panels flicker or show lines at the 2.8 V of earlier HiBy firmware.
 * `soc_msc.sh` is HiBy's, unchanged: `msc0` (the radio SDIO bus) runs at 40 MHz on every unit. The builder can
   instead pick 50 MHz on X1600E (`"msc0_probe": true` in the manifest policy); that is off.
 

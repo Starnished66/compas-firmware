@@ -170,21 +170,11 @@ def apply_script_edits(drivers: pathlib.Path, pol: dict) -> dict:
     axp = drivers / "axp2101.sh"
     replace_once(axp, "charge_voltage_limit=4400", f"charge_voltage_limit={pol['charge_voltage_limit']}")
     replace_once(axp, "charge_term_current=100", f"charge_term_current={pol['charge_term_current']}")
-    text = axp.read_text()
-    # v2.0 raises bldo1/bldo2 (LCD supplies) from 2.8 to 3.0 V for every unit. Not needed for the
-    # AIC radio, so X1600E keeps the 2.8 V it has always run at.
-    bldo = pol["bldo_work_voltage_uv"]
-    if text.count("work_voltage=3000000 suspend_volage=3000000") != 2:
-        fail("axp2101.sh no longer has the expected bldo1/bldo2 3.0 V settings")
-    for name in ("bldo1", "bldo2"):
-        text = re.sub(rf'(regulator_name={name} boot_on=disable )work_voltage=3000000 suspend_volage=3000000',
-                      rf"\g<1>work_voltage={bldo} suspend_volage={bldo}", text)
-    if "dcdc4_auto_x1600e_en_hn=1" not in text or text.count(f"work_voltage={bldo}") < 2:
-        fail("axp2101.sh edit failed")
-    axp.write_text(text)
+    if "dcdc4_auto_x1600e_en_hn=1" not in axp.read_text():
+        fail("axp2101.sh no longer has dcdc4_auto_x1600e_en_hn=1")
     edits = {
-        "/module_driver/axp2101.sh": "charging 4400/100 -> 4350 mV/70 mA; bldo1/bldo2 3.0 V -> 2.8 V; "
-                                     "dcdc4_auto_x1600e_en_hn=1 kept",
+        "/module_driver/axp2101.sh": "charging 4400/100 -> 4350 mV/70 mA; HiBy's 3.0 V LCD supplies "
+                                     "and dcdc4_auto_x1600e_en_hn=1 kept",
     }
     if pol.get("msc0_probe"):
         # Optional: 40 MHz only on X1600EN/HN. Off by default; HiBy's loader ships unchanged.
