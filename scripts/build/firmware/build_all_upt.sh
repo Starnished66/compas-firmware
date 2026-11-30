@@ -86,6 +86,7 @@ if [[ " $boards " == *" tempotec_v1 "* ]]; then
         --r1-candidate "$out_dir/r1.upt" --output "$out_dir/v1.upt" \
         --md5-output "$out_dir/v1_md5.txt" --manifest "$out_dir/v1-manifest.json" \
         --tmp "$tmp" --md5-template "$repo/firmware/v1/v1_md5.template.txt"
+    cp "$player_dir/compas_player_target_tempotec_v1" "$out_dir/compas_player_tempotec_v1"
 fi
 
 (

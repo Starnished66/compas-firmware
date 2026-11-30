@@ -250,6 +250,8 @@ if [[ -f $out/v1.upt ]]; then
     python3 -I "$repo/scripts/build/firmware/check_v1_kernel.py" \
         --ota-dir "$work/v1/upt/ota_v0" --root "$root" --kernel-output "$work/v1/xImage"
     grep -aq 'COMPAS_PLAYER_BOARD:tempotec_v1' "$root/usr/bin/compas_player"
+    # The standalone player update is the same binary the image ships.
+    cmp -- "$out/compas_player_tempotec_v1" "$root/usr/bin/compas_player"
     # Panel-sized (240x320) artwork, not the shared 480x800 one.
     for logo in logo.jpeg logo1.jpeg logo2.jpeg; do
         cmp -- "$repo/assets/v1/etc/$logo" "$root/etc/$logo"

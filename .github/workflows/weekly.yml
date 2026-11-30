@@ -104,8 +104,8 @@ jobs:
             echo "- **r1.upt** — complete firmware update; use only on the HiBy R1."
             echo "- **r3proii.upt** — complete firmware update; use only on the HiBy R3 Pro II."
             echo "- **r3ii_2025.upt** — complete firmware update; use only on the HiBy R3II (2025)."
-            echo "- **v1.upt** and **v1_md5.txt** — complete firmware update for the TempoTec V1 (early build)."
-            echo "- **compas_player**, **compas_player_r3proii**, **compas_player_r3ii_2025** — standalone player updates (copy to **SD/.compas/compas_player**, then choose Settings > Updates > Player Update > Install from SD card)."
+            echo "- **v1.upt** and **v1_md5.txt** — complete firmware update for the TempoTec V1."
+            echo "- **compas_player**, **compas_player_r3proii**, **compas_player_r3ii_2025**, **compas_player_tempotec_v1** — standalone player updates (copy to **SD/.compas/compas_player**, then choose Settings > Updates > Player Update > Install from SD card)."
             echo
             echo "Checksums are attached in **SHA256SUMS**."
             echo
