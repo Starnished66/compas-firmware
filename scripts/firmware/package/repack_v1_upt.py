@@ -824,7 +824,9 @@ def copy_theme_and_fonts(r1_root: pathlib.Path, v1_root: pathlib.Path) -> dict[s
             theme_files.append(p)
     if not theme_files:
         raise RepackError("approved theme2 is empty")
-    shutil.copytree(source_theme, target_theme)
+    # The R1's pre-scaled Home icons are the wrong size for this panel; without
+    # them the player uses the PNGs as before.
+    shutil.copytree(source_theme, target_theme, ignore=shutil.ignore_patterns("*.[0-9]*x[0-9]*.bin"))
 
     font_source = r1_root / "usr/resource/fonts"
     font_target = v1_root / "usr/resource/fonts"

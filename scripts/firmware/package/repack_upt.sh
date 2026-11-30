@@ -1002,6 +1002,11 @@ fi
 for logo in logo.jpeg logo2.jpeg; do
     cp -p "$work/root/etc/logo1.jpeg" "$work/root/etc/$logo"
 done
+# Home icons ready to draw at the size the player shows them (BOARD_SCALE_PX(133)
+# on this panel's width), so the first Home frame skips the PNG decode and scaling.
+case $board in r3ii_2025) home_icon_px=89 ;; *) home_icon_px=133 ;; esac
+python3 -I "$repo/scripts/firmware/package/prescale_icons.py" \
+    "$work/root/usr/resource/litegui/theme2" --px "$home_icon_px" >/dev/null
 python3 "$repo/scripts/generators/fonts/generate_ui_fonts.py" --verify
 copy_tracked_assets assets/fonts  "$work/root/usr/resource/fonts"
 python3 "$repo/scripts/generators/fonts/generate_ui_fonts.py" --verify --font-directory "$work/root/usr/resource/fonts"
