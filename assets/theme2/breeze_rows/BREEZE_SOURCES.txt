@@ -29,6 +29,7 @@ that image; the stock icon stays the fallback.
   submenu_books.png                  <- apps/22/accessories-text-editor.svg (kwrite.svg), #fdd175 (TXT Reader)
   submenu_favorites.png              <- emblems/22/emblem-favorite.svg, #72d3f7
   submenu_update_database.png        <- actions/22/view-refresh.svg, #6cd2f1
+  settings_updates.png               <- status/22/update-none.svg (system-software-update), #6cd2f1
   submenu_refresh_metadata.png       <- actions/22/tag-edit.svg, #f5a5a2
   submenu_refresh_covers.png         <- actions/22/view-preview.svg, #b498e8
   submenu_external_apps.png          <- actions/22/view-list-icons.svg, #8fb1f5
