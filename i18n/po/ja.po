@@ -612,8 +612,6 @@ msgstr "ライセンス：%s"
 msgid "Size: %s"
 msgstr "サイズ：%s"
 
-msgid "Updating replaces bundled games and their saves. Games in SD/Games are kept."
-msgstr "更新すると、付属ゲームとそのセーブデータが置き換えられます。SD/Games内のゲームは残ります。"
 
 msgid "Update"
 msgstr "更新"
@@ -4330,3 +4328,6 @@ msgstr "このバージョンの Compás は、より新しいライブラリ形
 
 msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
 msgstr "適用するにはライブラリを更新してください。更新中も再生を続けられます。しばらく時間がかかることがあります。"
+
+msgid "Active"
+msgstr "使用中"

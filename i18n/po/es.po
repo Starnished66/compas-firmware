@@ -650,8 +650,6 @@ msgstr "Licencia: %s"
 msgid "Size: %s"
 msgstr "Tamaño: %s"
 
-msgid "Updating replaces bundled games and their saves. Games in SD/Games are kept."
-msgstr "Actualizar reemplaza los juegos incluidos y sus partidas guardadas. Los juegos en SD/Games se conservan."
 
 msgid "No emulators are available in the catalog."
 msgstr "No hay emuladores disponibles en el catálogo."
@@ -4546,3 +4544,6 @@ msgstr "Esta versión de Compás usa un formato de biblioteca más nuevo."
 
 msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
 msgstr "Actualiza la biblioteca para aplicarlo. Puedes seguir escuchando mientras se actualiza. Esto puede tardar un poco."
+
+msgid "Active"
+msgstr "Activo"

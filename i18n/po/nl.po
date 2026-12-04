@@ -633,8 +633,6 @@ msgstr "Licentie: %s"
 msgid "Size: %s"
 msgstr "Grootte: %s"
 
-msgid "Updating replaces bundled games and their saves. Games in SD/Games are kept."
-msgstr "Bijwerken vervangt meegeleverde games en hun opgeslagen voortgang. Games in SD/Games blijven behouden."
 
 msgid "Update"
 msgstr "Bijwerken"
@@ -4512,3 +4510,6 @@ msgstr "Deze versie van Compás gebruikt een nieuwer bibliotheekformaat."
 
 msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
 msgstr "Werk de bibliotheek bij om dit toe te passen. Je kunt blijven luisteren tijdens de update. Dit kan even duren."
+
+msgid "Active"
+msgstr "Actief"

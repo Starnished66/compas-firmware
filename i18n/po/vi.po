@@ -612,8 +612,6 @@ msgstr "Giấy phép: %s"
 msgid "Size: %s"
 msgstr "Kích thước: %s"
 
-msgid "Updating replaces bundled games and their saves. Games in SD/Games are kept."
-msgstr "Cập nhật sẽ thay thế trò chơi cài sẵn và dữ liệu lưu của chúng. Trò chơi trong SD/Games vẫn được giữ."
 
 msgid "Update"
 msgstr "Cập nhật"
@@ -4330,3 +4328,6 @@ msgstr "Phiên bản Compás này dùng định dạng thư viện mới hơn."
 
 msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
 msgstr "Hãy cập nhật thư viện để áp dụng. Bạn có thể tiếp tục nghe nhạc trong khi cập nhật. Việc này có thể mất một lúc."
+
+msgid "Active"
+msgstr "Đang dùng"

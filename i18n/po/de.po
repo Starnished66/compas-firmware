@@ -631,8 +631,6 @@ msgstr "Lizenz: %s"
 msgid "Size: %s"
 msgstr "Größe: %s"
 
-msgid "Updating replaces bundled games and their saves. Games in SD/Games are kept."
-msgstr "Beim Update werden mitgelieferte Spiele und ihre Spielstände ersetzt. Spiele in SD/Games bleiben erhalten."
 
 msgid "Update"
 msgstr "Aktualisieren"
@@ -4500,3 +4498,6 @@ msgstr "Diese Version von Compás verwendet ein neueres Bibliotheksformat."
 
 msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
 msgstr "Aktualisiere die Bibliothek, um die Änderung anzuwenden. Du kannst während der Aktualisierung weiter Musik hören. Das kann eine Weile dauern."
+
+msgid "Active"
+msgstr "Aktiv"

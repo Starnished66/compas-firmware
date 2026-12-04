@@ -655,9 +655,6 @@ msgstr ""
 msgid "Size: %s"
 msgstr ""
 
-msgid ""
-"Updating replaces bundled games and their saves. Games in SD/Games are kept."
-msgstr ""
 
 msgid "Update"
 msgstr ""
@@ -4387,4 +4384,7 @@ msgid "Hide top bar"
 msgstr ""
 
 msgid "Hide top bar and back button"
+msgstr ""
+
+msgid "Active"
 msgstr ""

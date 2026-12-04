@@ -633,8 +633,6 @@ msgstr "Lisenssi: %s"
 msgid "Size: %s"
 msgstr "Koko: %s"
 
-msgid "Updating replaces bundled games and their saves. Games in SD/Games are kept."
-msgstr "Päivitys korvaa mukana tulleet pelit ja niiden tallennukset. Kansion SD/Games pelit säilyvät."
 
 msgid "Update"
 msgstr "Päivitä"
@@ -4514,3 +4512,6 @@ msgstr "Tämä Compás-versio käyttää uudempaa kirjastomuotoa."
 
 msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
 msgstr "Päivitä kirjasto ottaaksesi muutoksen käyttöön. Voit jatkaa kuuntelua päivityksen aikana. Tämä voi kestää hetken."
+
+msgid "Active"
+msgstr "Käytössä"
