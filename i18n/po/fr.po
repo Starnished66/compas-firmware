@@ -281,21 +281,8 @@ msgstr "Mode voiture"
 msgid "Plugins"
 msgstr "Plugins"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "Page %d sur %d"
-
-msgid "Go to page"
-msgstr "Aller à la page"
-
 msgid "Cancel"
 msgstr "Annuler"
-
-msgid "Previous"
-msgstr "Précédent"
-
-msgid "Next"
-msgstr "Suivant"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Dossier trop volumineux à indexer (appuyez sur Retour)"
@@ -4553,3 +4540,57 @@ msgstr "Mettez à jour la bibliothèque pour appliquer ce changement. Vous pouve
 
 msgid "Active"
 msgstr "Actif"
+
+msgid "Up"
+msgstr "Monter"
+
+msgid "Hidden files"
+msgstr "Fichiers cachés"
+
+msgid "Details"
+msgstr "Détails"
+
+msgid "Size"
+msgstr "Taille"
+
+msgid "Modified"
+msgstr "Modifié"
+
+msgid "Unknown"
+msgstr "Inconnu"
+
+msgid "Copying"
+msgstr "Copie en cours"
+
+msgid "Moving"
+msgstr "Déplacement en cours"
+
+msgid "Deleting"
+msgstr "Suppression en cours"
+
+msgid "Retry"
+msgstr "Réessayer"
+
+msgid "Folder actions"
+msgstr "Actions du dossier"
+
+msgid "Paste here"
+msgstr "Coller ici"
+
+msgid "Find"
+msgstr "Rechercher"
+
+msgid "Next match"
+msgstr "Résultat suivant"
+
+msgid "No match"
+msgstr "Aucun résultat"
+
+msgid "Search wrapped"
+msgstr "Recherche reprise au début"
+
+msgid "Unable to read folder"
+msgstr "Impossible de lire le dossier"
+
+msgid "%s · %d"
+msgstr "%s · %d"

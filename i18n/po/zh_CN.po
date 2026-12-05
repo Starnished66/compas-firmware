@@ -268,21 +268,8 @@ msgstr "车载模式"
 msgid "Plugins"
 msgstr "插件"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "第 %d 页，共 %d 页"
-
-msgid "Go to page"
-msgstr "跳转到页"
-
 msgid "Cancel"
 msgstr "取消"
-
-msgid "Previous"
-msgstr "上一页"
-
-msgid "Next"
-msgstr "下一步"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "文件夹过大，无法索引（点按返回）"
@@ -4588,3 +4575,57 @@ msgstr "请更新媒体库以应用更改。更新期间可以继续听音乐。
 
 msgid "Active"
 msgstr "使用中"
+
+msgid "Up"
+msgstr "上一级"
+
+msgid "Hidden files"
+msgstr "隐藏文件"
+
+msgid "Details"
+msgstr "详情"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "Modified"
+msgstr "修改时间"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Copying"
+msgstr "正在复制"
+
+msgid "Moving"
+msgstr "正在移动"
+
+msgid "Deleting"
+msgstr "正在删除"
+
+msgid "Retry"
+msgstr "重试"
+
+msgid "Folder actions"
+msgstr "文件夹操作"
+
+msgid "Paste here"
+msgstr "粘贴到此处"
+
+msgid "Find"
+msgstr "查找"
+
+msgid "Next match"
+msgstr "下一个匹配"
+
+msgid "No match"
+msgstr "无匹配"
+
+msgid "Search wrapped"
+msgstr "已从头继续查找"
+
+msgid "Unable to read folder"
+msgstr "无法读取文件夹"
+
+msgid "%s · %d"
+msgstr "%s · %d"

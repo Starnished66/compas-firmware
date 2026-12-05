@@ -260,21 +260,8 @@ msgstr "Modo automóvel"
 msgid "Plugins"
 msgstr "Módulos"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "Página %d de %d"
-
-msgid "Go to page"
-msgstr "Ir para a página"
-
 msgid "Cancel"
 msgstr "Cancelar"
-
-msgid "Previous"
-msgstr "Anterior"
-
-msgid "Next"
-msgstr "Seguinte"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Pasta demasiado grande para indexar (toque em Voltar)"
@@ -4516,3 +4503,57 @@ msgstr "Atualize a biblioteca para aplicar. Pode continuar a ouvir enquanto atua
 
 msgid "Active"
 msgstr "Ativo"
+
+msgid "Up"
+msgstr "Acima"
+
+msgid "Hidden files"
+msgstr "Ficheiros ocultos"
+
+msgid "Details"
+msgstr "Detalhes"
+
+msgid "Size"
+msgstr "Tamanho"
+
+msgid "Modified"
+msgstr "Modificado"
+
+msgid "Unknown"
+msgstr "Desconhecido"
+
+msgid "Copying"
+msgstr "A copiar"
+
+msgid "Moving"
+msgstr "A mover"
+
+msgid "Deleting"
+msgstr "A eliminar"
+
+msgid "Retry"
+msgstr "Tentar novamente"
+
+msgid "Folder actions"
+msgstr "Ações da pasta"
+
+msgid "Paste here"
+msgstr "Colar aqui"
+
+msgid "Find"
+msgstr "Localizar"
+
+msgid "Next match"
+msgstr "Resultado seguinte"
+
+msgid "No match"
+msgstr "Nenhum resultado"
+
+msgid "Search wrapped"
+msgstr "Pesquisa retomada do início"
+
+msgid "Unable to read folder"
+msgstr "Não foi possível ler a pasta"
+
+msgid "%s · %d"
+msgstr "%s · %d"

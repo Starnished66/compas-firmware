@@ -275,21 +275,8 @@ msgstr "Modo auto"
 msgid "Plugins"
 msgstr "Plugins"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "Página %d de %d"
-
-msgid "Go to page"
-msgstr "Ir a la página"
-
 msgid "Cancel"
 msgstr "Cancelar"
-
-msgid "Previous"
-msgstr "Anterior"
-
-msgid "Next"
-msgstr "Siguiente"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Carpeta demasiado grande para indexar (toca Atrás)"
@@ -4547,3 +4534,57 @@ msgstr "Actualiza la biblioteca para aplicarlo. Puedes seguir escuchando mientra
 
 msgid "Active"
 msgstr "Activo"
+
+msgid "Up"
+msgstr "Subir"
+
+msgid "Hidden files"
+msgstr "Archivos ocultos"
+
+msgid "Details"
+msgstr "Detalles"
+
+msgid "Size"
+msgstr "Tamaño"
+
+msgid "Modified"
+msgstr "Modificado"
+
+msgid "Unknown"
+msgstr "Desconocido"
+
+msgid "Copying"
+msgstr "Copiando"
+
+msgid "Moving"
+msgstr "Moviendo"
+
+msgid "Deleting"
+msgstr "Eliminando"
+
+msgid "Retry"
+msgstr "Reintentar"
+
+msgid "Folder actions"
+msgstr "Acciones de carpeta"
+
+msgid "Paste here"
+msgstr "Pegar aquí"
+
+msgid "Find"
+msgstr "Buscar"
+
+msgid "Next match"
+msgstr "Siguiente coincidencia"
+
+msgid "No match"
+msgstr "Sin coincidencias"
+
+msgid "Search wrapped"
+msgstr "Búsqueda desde el inicio"
+
+msgid "Unable to read folder"
+msgstr "No se puede leer la carpeta"
+
+msgid "%s · %d"
+msgstr "%s · %d"

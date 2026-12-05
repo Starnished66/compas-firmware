@@ -259,21 +259,8 @@ msgstr "Automodus"
 msgid "Plugins"
 msgstr "Plugins"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "Pagina %d van %d"
-
-msgid "Go to page"
-msgstr "Ga naar pagina"
-
 msgid "Cancel"
 msgstr "Annuleren"
-
-msgid "Previous"
-msgstr "Vorige"
-
-msgid "Next"
-msgstr "Volgende"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Map te groot om te indexeren (tik op Terug)"
@@ -4513,3 +4500,57 @@ msgstr "Werk de bibliotheek bij om dit toe te passen. Je kunt blijven luisteren 
 
 msgid "Active"
 msgstr "Actief"
+
+msgid "Up"
+msgstr "Omhoog"
+
+msgid "Hidden files"
+msgstr "Verborgen bestanden"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Size"
+msgstr "Grootte"
+
+msgid "Modified"
+msgstr "Gewijzigd"
+
+msgid "Unknown"
+msgstr "Onbekend"
+
+msgid "Copying"
+msgstr "Kopiëren"
+
+msgid "Moving"
+msgstr "Verplaatsen"
+
+msgid "Deleting"
+msgstr "Verwijderen"
+
+msgid "Retry"
+msgstr "Opnieuw proberen"
+
+msgid "Folder actions"
+msgstr "Mapacties"
+
+msgid "Paste here"
+msgstr "Hier plakken"
+
+msgid "Find"
+msgstr "Zoeken"
+
+msgid "Next match"
+msgstr "Volgende overeenkomst"
+
+msgid "No match"
+msgstr "Geen overeenkomst"
+
+msgid "Search wrapped"
+msgstr "Zoeken hervat vanaf begin"
+
+msgid "Unable to read folder"
+msgstr "Kan map niet lezen"
+
+msgid "%s · %d"
+msgstr "%s · %d"

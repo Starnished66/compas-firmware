@@ -257,21 +257,8 @@ msgstr "Режим автомобіля"
 msgid "Plugins"
 msgstr "Плагіни"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "Сторінка %d з %d"
-
-msgid "Go to page"
-msgstr "Перейти до сторінки"
-
 msgid "Cancel"
 msgstr "Скасувати"
-
-msgid "Previous"
-msgstr "Попередній"
-
-msgid "Next"
-msgstr "Далі"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Папка завелика для індексації (натисніть «Назад»)"
@@ -4524,3 +4511,57 @@ msgstr "Оновіть бібліотеку, щоб застосувати зм�
 
 msgid "Active"
 msgstr "Використовується"
+
+msgid "Up"
+msgstr "Вгору"
+
+msgid "Hidden files"
+msgstr "Приховані файли"
+
+msgid "Details"
+msgstr "Відомості"
+
+msgid "Size"
+msgstr "Розмір"
+
+msgid "Modified"
+msgstr "Змінено"
+
+msgid "Unknown"
+msgstr "Невідомо"
+
+msgid "Copying"
+msgstr "Копіювання"
+
+msgid "Moving"
+msgstr "Переміщення"
+
+msgid "Deleting"
+msgstr "Видалення"
+
+msgid "Retry"
+msgstr "Повторити"
+
+msgid "Folder actions"
+msgstr "Дії з текою"
+
+msgid "Paste here"
+msgstr "Вставити сюди"
+
+msgid "Find"
+msgstr "Знайти"
+
+msgid "Next match"
+msgstr "Наступний збіг"
+
+msgid "No match"
+msgstr "Немає збігів"
+
+msgid "Search wrapped"
+msgstr "Пошук продовжено з початку"
+
+msgid "Unable to read folder"
+msgstr "Не вдалося прочитати теку"
+
+msgid "%s · %d"
+msgstr "%s · %d"

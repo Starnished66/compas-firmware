@@ -259,21 +259,8 @@ msgstr "Autotila"
 msgid "Plugins"
 msgstr "Liitännäiset"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "Sivu %d / %d"
-
-msgid "Go to page"
-msgstr "Siirry sivulle"
-
 msgid "Cancel"
 msgstr "Peruuta"
-
-msgid "Previous"
-msgstr "Edellinen"
-
-msgid "Next"
-msgstr "Seuraava"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Kansio on liian suuri indeksoitavaksi (napauta Takaisin)"
@@ -4515,3 +4502,57 @@ msgstr "Päivitä kirjasto ottaaksesi muutoksen käyttöön. Voit jatkaa kuuntel
 
 msgid "Active"
 msgstr "Käytössä"
+
+msgid "Up"
+msgstr "Ylös"
+
+msgid "Hidden files"
+msgstr "Piilotiedostot"
+
+msgid "Details"
+msgstr "Tiedot"
+
+msgid "Size"
+msgstr "Koko"
+
+msgid "Modified"
+msgstr "Muokattu"
+
+msgid "Unknown"
+msgstr "Tuntematon"
+
+msgid "Copying"
+msgstr "Kopioidaan"
+
+msgid "Moving"
+msgstr "Siirretään"
+
+msgid "Deleting"
+msgstr "Poistetaan"
+
+msgid "Retry"
+msgstr "Yritä uudelleen"
+
+msgid "Folder actions"
+msgstr "Kansiotoiminnot"
+
+msgid "Paste here"
+msgstr "Liitä tähän"
+
+msgid "Find"
+msgstr "Etsi"
+
+msgid "Next match"
+msgstr "Seuraava osuma"
+
+msgid "No match"
+msgstr "Ei osumia"
+
+msgid "Search wrapped"
+msgstr "Haku jatkuu alusta"
+
+msgid "Unable to read folder"
+msgstr "Kansiota ei voi lukea"
+
+msgid "%s · %d"
+msgstr "%s · %d"

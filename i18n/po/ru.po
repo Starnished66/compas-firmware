@@ -276,21 +276,8 @@ msgstr "Режим автомобиля"
 msgid "Plugins"
 msgstr "Плагины"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "Страница %d из %d"
-
-msgid "Go to page"
-msgstr "Перейти к странице"
-
 msgid "Cancel"
 msgstr "Отмена"
-
-msgid "Previous"
-msgstr "Предыдущий"
-
-msgid "Next"
-msgstr "Далее"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Папка слишком велика для индексации (нажмите «Назад»)"
@@ -4543,3 +4530,57 @@ msgstr "Обновите библиотеку, чтобы применить и�
 
 msgid "Active"
 msgstr "Используется"
+
+msgid "Up"
+msgstr "Вверх"
+
+msgid "Hidden files"
+msgstr "Скрытые файлы"
+
+msgid "Details"
+msgstr "Сведения"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Modified"
+msgstr "Изменён"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Copying"
+msgstr "Копирование"
+
+msgid "Moving"
+msgstr "Перемещение"
+
+msgid "Deleting"
+msgstr "Удаление"
+
+msgid "Retry"
+msgstr "Повторить"
+
+msgid "Folder actions"
+msgstr "Действия с папкой"
+
+msgid "Paste here"
+msgstr "Вставить сюда"
+
+msgid "Find"
+msgstr "Найти"
+
+msgid "Next match"
+msgstr "Следующее совпадение"
+
+msgid "No match"
+msgstr "Нет совпадений"
+
+msgid "Search wrapped"
+msgstr "Поиск продолжен с начала"
+
+msgid "Unable to read folder"
+msgstr "Не удалось прочитать папку"
+
+msgid "%s · %d"
+msgstr "%s · %d"

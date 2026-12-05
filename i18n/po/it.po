@@ -281,21 +281,8 @@ msgstr "Modalità auto"
 msgid "Plugins"
 msgstr "Plugin"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "Pagina %d di %d"
-
-msgid "Go to page"
-msgstr "Vai alla pagina"
-
 msgid "Cancel"
 msgstr "Annulla"
-
-msgid "Previous"
-msgstr "Precedente"
-
-msgid "Next"
-msgstr "Avanti"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Cartella troppo grande da indicizzare (tocca Indietro)"
@@ -4553,3 +4540,57 @@ msgstr "Aggiorna la libreria per applicare la modifica. Puoi continuare ad ascol
 
 msgid "Active"
 msgstr "Attivo"
+
+msgid "Up"
+msgstr "Su"
+
+msgid "Hidden files"
+msgstr "File nascosti"
+
+msgid "Details"
+msgstr "Dettagli"
+
+msgid "Size"
+msgstr "Dimensione"
+
+msgid "Modified"
+msgstr "Modificato"
+
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+msgid "Copying"
+msgstr "Copia in corso"
+
+msgid "Moving"
+msgstr "Spostamento in corso"
+
+msgid "Deleting"
+msgstr "Eliminazione in corso"
+
+msgid "Retry"
+msgstr "Riprova"
+
+msgid "Folder actions"
+msgstr "Azioni cartella"
+
+msgid "Paste here"
+msgstr "Incolla qui"
+
+msgid "Find"
+msgstr "Trova"
+
+msgid "Next match"
+msgstr "Risultato successivo"
+
+msgid "No match"
+msgstr "Nessun risultato"
+
+msgid "Search wrapped"
+msgstr "Ricerca ripresa dall’inizio"
+
+msgid "Unable to read folder"
+msgstr "Impossibile leggere la cartella"
+
+msgid "%s · %d"
+msgstr "%s · %d"

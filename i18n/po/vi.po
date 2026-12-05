@@ -249,20 +249,8 @@ msgstr "Chế độ ô tô"
 msgid "Plugins"
 msgstr "Plugin"
 
-msgid "Page %d of %d"
-msgstr "%d/%d trang"
-
-msgid "Go to page"
-msgstr "Đi tới trang"
-
 msgid "Cancel"
 msgstr "Hủy bỏ"
-
-msgid "Previous"
-msgstr "Trước đó"
-
-msgid "Next"
-msgstr "Tiếp theo"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Thư mục quá lớn để lập chỉ mục (nhấn Quay lại)"
@@ -4331,3 +4319,57 @@ msgstr "Hãy cập nhật thư viện để áp dụng. Bạn có thể tiếp t
 
 msgid "Active"
 msgstr "Đang dùng"
+
+msgid "Up"
+msgstr "Lên"
+
+msgid "Hidden files"
+msgstr "Tệp ẩn"
+
+msgid "Details"
+msgstr "Chi tiết"
+
+msgid "Size"
+msgstr "Kích thước"
+
+msgid "Modified"
+msgstr "Đã sửa đổi"
+
+msgid "Unknown"
+msgstr "Không rõ"
+
+msgid "Copying"
+msgstr "Đang sao chép"
+
+msgid "Moving"
+msgstr "Đang di chuyển"
+
+msgid "Deleting"
+msgstr "Đang xóa"
+
+msgid "Retry"
+msgstr "Thử lại"
+
+msgid "Folder actions"
+msgstr "Thao tác thư mục"
+
+msgid "Paste here"
+msgstr "Dán vào đây"
+
+msgid "Find"
+msgstr "Tìm"
+
+msgid "Next match"
+msgstr "Kết quả tiếp theo"
+
+msgid "No match"
+msgstr "Không có kết quả"
+
+msgid "Search wrapped"
+msgstr "Tìm tiếp từ đầu"
+
+msgid "Unable to read folder"
+msgstr "Không thể đọc thư mục"
+
+msgid "%s · %d"
+msgstr "%s · %d"

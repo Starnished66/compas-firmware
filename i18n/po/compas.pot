@@ -264,20 +264,7 @@ msgstr ""
 msgid "Plugins"
 msgstr ""
 
-#, c-format
-msgid "Page %d of %d"
-msgstr ""
-
-msgid "Go to page"
-msgstr ""
-
 msgid "Cancel"
-msgstr ""
-
-msgid "Previous"
-msgstr ""
-
-msgid "Next"
 msgstr ""
 
 msgid "Folder too large to index (tap Back)"
@@ -4387,4 +4374,58 @@ msgid "Hide top bar and back button"
 msgstr ""
 
 msgid "Active"
+msgstr ""
+
+msgid "Up"
+msgstr ""
+
+msgid "Hidden files"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Modified"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Copying"
+msgstr ""
+
+msgid "Moving"
+msgstr ""
+
+msgid "Deleting"
+msgstr ""
+
+msgid "Retry"
+msgstr ""
+
+msgid "Folder actions"
+msgstr ""
+
+msgid "Paste here"
+msgstr ""
+
+msgid "Find"
+msgstr ""
+
+msgid "Next match"
+msgstr ""
+
+msgid "No match"
+msgstr ""
+
+msgid "Search wrapped"
+msgstr ""
+
+msgid "Unable to read folder"
+msgstr ""
+
+msgid "%s · %d"
 msgstr ""

@@ -257,21 +257,8 @@ msgstr "Auto-Modus"
 msgid "Plugins"
 msgstr "Plugins"
 
-#, c-format
-msgid "Page %d of %d"
-msgstr "Seite %d von %d"
-
-msgid "Go to page"
-msgstr "Zu Seite wechseln"
-
 msgid "Cancel"
 msgstr "Abbrechen"
-
-msgid "Previous"
-msgstr "Vorherige"
-
-msgid "Next"
-msgstr "Weiter"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "Ordner zu groß zum Indizieren (Zurück antippen)"
@@ -4501,3 +4488,57 @@ msgstr "Aktualisiere die Bibliothek, um die Änderung anzuwenden. Du kannst wäh
 
 msgid "Active"
 msgstr "Aktiv"
+
+msgid "Up"
+msgstr "Nach oben"
+
+msgid "Hidden files"
+msgstr "Versteckte Dateien"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Size"
+msgstr "Größe"
+
+msgid "Modified"
+msgstr "Geändert"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Copying"
+msgstr "Kopieren"
+
+msgid "Moving"
+msgstr "Verschieben"
+
+msgid "Deleting"
+msgstr "Löschen"
+
+msgid "Retry"
+msgstr "Erneut versuchen"
+
+msgid "Folder actions"
+msgstr "Ordneraktionen"
+
+msgid "Paste here"
+msgstr "Hier einfügen"
+
+msgid "Find"
+msgstr "Suchen"
+
+msgid "Next match"
+msgstr "Nächster Treffer"
+
+msgid "No match"
+msgstr "Kein Treffer"
+
+msgid "Search wrapped"
+msgstr "Suche vom Anfang fortgesetzt"
+
+msgid "Unable to read folder"
+msgstr "Ordner kann nicht gelesen werden"
+
+msgid "%s · %d"
+msgstr "%s · %d"

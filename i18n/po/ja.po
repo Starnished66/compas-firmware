@@ -249,20 +249,8 @@ msgstr "車載モード"
 msgid "Plugins"
 msgstr "プラグイン"
 
-msgid "Page %d of %d"
-msgstr "%d / %dページ"
-
-msgid "Go to page"
-msgstr "ページへ移動"
-
 msgid "Cancel"
 msgstr "キャンセル"
-
-msgid "Previous"
-msgstr "前へ"
-
-msgid "Next"
-msgstr "次へ"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "フォルダーが大きすぎてインデックスを作成できません（戻るをタップ）"
@@ -4331,3 +4319,57 @@ msgstr "適用するにはライブラリを更新してください。更新中
 
 msgid "Active"
 msgstr "使用中"
+
+msgid "Up"
+msgstr "上へ"
+
+msgid "Hidden files"
+msgstr "隠しファイル"
+
+msgid "Details"
+msgstr "詳細"
+
+msgid "Size"
+msgstr "サイズ"
+
+msgid "Modified"
+msgstr "更新日時"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Copying"
+msgstr "コピー中"
+
+msgid "Moving"
+msgstr "移動中"
+
+msgid "Deleting"
+msgstr "削除中"
+
+msgid "Retry"
+msgstr "再試行"
+
+msgid "Folder actions"
+msgstr "フォルダー操作"
+
+msgid "Paste here"
+msgstr "ここに貼り付け"
+
+msgid "Find"
+msgstr "検索"
+
+msgid "Next match"
+msgstr "次の一致"
+
+msgid "No match"
+msgstr "一致なし"
+
+msgid "Search wrapped"
+msgstr "先頭から検索しました"
+
+msgid "Unable to read folder"
+msgstr "フォルダーを読み取れません"
+
+msgid "%s · %d"
+msgstr "%s · %d"
