@@ -852,9 +852,6 @@ msgstr[1] ""
 msgid "Select"
 msgstr ""
 
-msgid "Hide hidden files"
-msgstr ""
-
 msgid "Show hidden files"
 msgstr ""
 
@@ -4358,7 +4355,7 @@ msgstr ""
 msgid "This version of Compás uses a newer library format."
 msgstr ""
 
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
+msgid "Update the library to apply it. This may take a while."
 msgstr ""
 
 msgid "Player top bar"
@@ -4428,4 +4425,7 @@ msgid "Unable to read folder"
 msgstr ""
 
 msgid "%s · %d"
+msgstr ""
+#: src/ui/library/browse/gui_library_scan.c
+msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
 msgstr ""

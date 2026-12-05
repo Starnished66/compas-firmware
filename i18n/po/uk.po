@@ -832,9 +832,6 @@ msgstr[2] "Вставити сюди %d елементів"
 msgid "Select"
 msgstr "Вибрати"
 
-msgid "Hide hidden files"
-msgstr "Приховати приховані файли"
-
 msgid "Show hidden files"
 msgstr "Показати приховані файли"
 
@@ -4506,8 +4503,8 @@ msgstr "Потрібне оновлення бібліотеки"
 msgid "This version of Compás uses a newer library format."
 msgstr "Ця версія Compás використовує новіший формат бібліотеки."
 
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
-msgstr "Оновіть бібліотеку, щоб застосувати зміни. Під час оновлення можна продовжувати слухати музику. Це може тривати певний час."
+msgid "Update the library to apply it. This may take a while."
+msgstr "Оновіть бібліотеку, щоб застосувати зміни. Це може тривати певний час."
 
 msgid "Active"
 msgstr "Використовується"
@@ -4565,3 +4562,6 @@ msgstr "Не вдалося прочитати теку"
 
 msgid "%s · %d"
 msgstr "%s · %d"
+#: src/ui/library/browse/gui_library_scan.c
+msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
+msgstr "Compás 1.6.5 зберігає всіх виконавців, виконавців альбому та всі жанри з ваших тегів."

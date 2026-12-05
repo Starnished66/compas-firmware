@@ -792,9 +792,6 @@ msgstr[0] "Dán %d mục vào đây"
 msgid "Select"
 msgstr "Lựa chọn"
 
-msgid "Hide hidden files"
-msgstr "Ẩn tệp ẩn"
-
 msgid "Show hidden files"
 msgstr "Hiện tệp ẩn"
 
@@ -4314,8 +4311,8 @@ msgstr "Cần cập nhật thư viện"
 msgid "This version of Compás uses a newer library format."
 msgstr "Phiên bản Compás này dùng định dạng thư viện mới hơn."
 
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
-msgstr "Hãy cập nhật thư viện để áp dụng. Bạn có thể tiếp tục nghe nhạc trong khi cập nhật. Việc này có thể mất một lúc."
+msgid "Update the library to apply it. This may take a while."
+msgstr "Hãy cập nhật thư viện để áp dụng. Việc này có thể mất một lúc."
 
 msgid "Active"
 msgstr "Đang dùng"
@@ -4373,3 +4370,6 @@ msgstr "Không thể đọc thư mục"
 
 msgid "%s · %d"
 msgstr "%s · %d"
+#: src/ui/library/browse/gui_library_scan.c
+msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
+msgstr "Compás 1.6.5 giữ lại mọi nghệ sĩ, nghệ sĩ album và thể loại trong thẻ của bạn."

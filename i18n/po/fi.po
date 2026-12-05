@@ -829,9 +829,6 @@ msgstr[1] "Liitä %d kohdetta tähän"
 msgid "Select"
 msgstr "Valitse"
 
-msgid "Hide hidden files"
-msgstr "Piilota piilotetut tiedostot"
-
 msgid "Show hidden files"
 msgstr "Näytä piilotetut tiedostot"
 
@@ -4497,8 +4494,8 @@ msgstr "Kirjaston päivitys tarvitaan"
 msgid "This version of Compás uses a newer library format."
 msgstr "Tämä Compás-versio käyttää uudempaa kirjastomuotoa."
 
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
-msgstr "Päivitä kirjasto ottaaksesi muutoksen käyttöön. Voit jatkaa kuuntelua päivityksen aikana. Tämä voi kestää hetken."
+msgid "Update the library to apply it. This may take a while."
+msgstr "Päivitä kirjasto ottaaksesi muutoksen käyttöön. Tämä voi kestää hetken."
 
 msgid "Active"
 msgstr "Käytössä"
@@ -4556,3 +4553,6 @@ msgstr "Kansiota ei voi lukea"
 
 msgid "%s · %d"
 msgstr "%s · %d"
+#: src/ui/library/browse/gui_library_scan.c
+msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
+msgstr "Compás 1.6.5 säilyttää kaikki tunnisteiden artistit, albumiartistit ja genret."

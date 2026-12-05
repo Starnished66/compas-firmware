@@ -864,9 +864,6 @@ msgstr[1] "Incolla %d elementi qui"
 msgid "Select"
 msgstr "Seleziona"
 
-msgid "Hide hidden files"
-msgstr "Nascondi file nascosti"
-
 msgid "Show hidden files"
 msgstr "Mostra file nascosti"
 
@@ -4535,8 +4532,8 @@ msgstr "Aggiornamento della libreria necessario"
 msgid "This version of Compás uses a newer library format."
 msgstr "Questa versione di Compás usa un formato di libreria più recente."
 
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
-msgstr "Aggiorna la libreria per applicare la modifica. Puoi continuare ad ascoltare durante l'aggiornamento. Potrebbe volerci un po'."
+msgid "Update the library to apply it. This may take a while."
+msgstr "Aggiorna la libreria per applicare la modifica. Potrebbe volerci un po'."
 
 msgid "Active"
 msgstr "Attivo"
@@ -4594,3 +4591,6 @@ msgstr "Impossibile leggere la cartella"
 
 msgid "%s · %d"
 msgstr "%s · %d"
+#: src/ui/library/browse/gui_library_scan.c
+msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
+msgstr "Compás 1.6.5 conserva tutti gli artisti, gli artisti dell’album e i generi nei tuoi tag."

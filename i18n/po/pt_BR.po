@@ -863,9 +863,6 @@ msgstr[1] "Colar %d itens aqui"
 msgid "Select"
 msgstr "Selecionar"
 
-msgid "Hide hidden files"
-msgstr "Ocultar arquivos ocultos"
-
 msgid "Show hidden files"
 msgstr "Mostrar arquivos ocultos"
 
@@ -4534,8 +4531,8 @@ msgstr "Atualização da biblioteca necessária"
 msgid "This version of Compás uses a newer library format."
 msgstr "Esta versão do Compás usa um formato de biblioteca mais novo."
 
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
-msgstr "Atualize a biblioteca para aplicar. Você pode continuar ouvindo enquanto ela atualiza. Isso pode demorar um pouco."
+msgid "Update the library to apply it. This may take a while."
+msgstr "Atualize a biblioteca para aplicar. Isso pode demorar um pouco."
 
 msgid "Active"
 msgstr "Ativo"
@@ -4593,3 +4590,6 @@ msgstr "Não foi possível ler a pasta"
 
 msgid "%s · %d"
 msgstr "%s · %d"
+#: src/ui/library/browse/gui_library_scan.c
+msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
+msgstr "O Compás 1.6.5 preserva todos os artistas, artistas do álbum e gêneros das suas tags."

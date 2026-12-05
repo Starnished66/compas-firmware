@@ -848,9 +848,6 @@ msgstr[0] "在此粘贴 %d 项"
 msgid "Select"
 msgstr "选择"
 
-msgid "Hide hidden files"
-msgstr "隐藏隐藏文件"
-
 msgid "Show hidden files"
 msgstr "显示隐藏文件"
 
@@ -4570,8 +4567,8 @@ msgstr "需要更新媒体库"
 msgid "This version of Compás uses a newer library format."
 msgstr "此版本的 Compás 使用了更新的媒体库格式。"
 
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
-msgstr "请更新媒体库以应用更改。更新期间可以继续听音乐。这可能需要一些时间。"
+msgid "Update the library to apply it. This may take a while."
+msgstr "请更新媒体库以应用更改。这可能需要一些时间。"
 
 msgid "Active"
 msgstr "使用中"
@@ -4629,3 +4626,6 @@ msgstr "无法读取文件夹"
 
 msgid "%s · %d"
 msgstr "%s · %d"
+#: src/ui/library/browse/gui_library_scan.c
+msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
+msgstr "Compás 1.6.5 会保留标签中的所有艺术家、专辑艺术家和流派。"

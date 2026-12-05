@@ -792,9 +792,6 @@ msgstr[0] "%d件の項目をここに貼り付け"
 msgid "Select"
 msgstr "選択"
 
-msgid "Hide hidden files"
-msgstr "隠しファイルを非表示"
-
 msgid "Show hidden files"
 msgstr "隠しファイルを表示"
 
@@ -4314,8 +4311,8 @@ msgstr "ライブラリの更新が必要です"
 msgid "This version of Compás uses a newer library format."
 msgstr "このバージョンの Compás は、より新しいライブラリ形式を使用しています。"
 
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
-msgstr "適用するにはライブラリを更新してください。更新中も再生を続けられます。しばらく時間がかかることがあります。"
+msgid "Update the library to apply it. This may take a while."
+msgstr "適用するにはライブラリを更新してください。しばらく時間がかかることがあります。"
 
 msgid "Active"
 msgstr "使用中"
@@ -4373,3 +4370,6 @@ msgstr "フォルダーを読み取れません"
 
 msgid "%s · %d"
 msgstr "%s · %d"
+#: src/ui/library/browse/gui_library_scan.c
+msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
+msgstr "Compás 1.6.5 はタグ内のすべてのアーティスト、アルバムアーティスト、ジャンルを保持します。"

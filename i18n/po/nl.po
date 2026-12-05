@@ -829,9 +829,6 @@ msgstr[1] "%d items hier plakken"
 msgid "Select"
 msgstr "Selecteren"
 
-msgid "Hide hidden files"
-msgstr "Verborgen bestanden verbergen"
-
 msgid "Show hidden files"
 msgstr "Verborgen bestanden weergeven"
 
@@ -4495,8 +4492,8 @@ msgstr "Bibliotheekupdate nodig"
 msgid "This version of Compás uses a newer library format."
 msgstr "Deze versie van Compás gebruikt een nieuwer bibliotheekformaat."
 
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
-msgstr "Werk de bibliotheek bij om dit toe te passen. Je kunt blijven luisteren tijdens de update. Dit kan even duren."
+msgid "Update the library to apply it. This may take a while."
+msgstr "Werk de bibliotheek bij om dit toe te passen. Dit kan even duren."
 
 msgid "Active"
 msgstr "Actief"
@@ -4554,3 +4551,6 @@ msgstr "Kan map niet lezen"
 
 msgid "%s · %d"
 msgstr "%s · %d"
+#: src/ui/library/browse/gui_library_scan.c
+msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
+msgstr "Compás 1.6.5 bewaart alle artiesten, albumartiesten en genres in je tags."
