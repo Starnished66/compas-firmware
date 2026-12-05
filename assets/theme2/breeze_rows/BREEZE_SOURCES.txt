@@ -35,7 +35,8 @@ that image; the stock icon stays the fallback.
   submenu_external_apps.png          <- actions/22/view-list-icons.svg, #8fb1f5
   submenu_cover_flow.png             <- the Cover Flow outline drawn for Compas (three frames), #8fb1f5
   settings_sound.png                 <- status/22/audio-volume-high.svg, #72dabe
-  settings_playback.png              <- actions/22/view-media-equalizer.svg, #c28df2
+  settings_playback.png              <- actions/22/media-playback-start.svg, #c28df2
+                                        (KDE Platform 6.11 Flatpak runtime, 2c059c881e50; 44x44, 6px padding)
   settings_display.png               <- actions/22/brightness-high.svg, #71d0f5
   settings_power.png                 <- status/22/battery-060.svg, #68ddb6
   settings_library.png               <- places/22/server-database.svg (network-server-database.svg), #f9cd71
