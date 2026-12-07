@@ -4542,3 +4542,24 @@ msgstr "%s · %d"
 #: src/ui/library/browse/gui_library_scan.c
 msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
 msgstr "Compás 1.6.5 behält alle Künstler, Albumkünstler und Genres aus deinen Tags bei."
+
+msgid "Adaptive"
+msgstr "Adaptiv"
+
+msgid "Battery"
+msgstr "Batterie"
+
+msgid "Case"
+msgstr "Ladecase"
+
+msgid "Noise Cancelling"
+msgstr "Geräuschunterdrückung"
+
+msgid "ANC On"
+msgstr "ANC ein"
+
+msgid "Transparency"
+msgstr "Transparenz"
+
+msgid "Connect your %s to see their settings."
+msgstr "Verbinde deine %s, um ihre Einstellungen zu sehen."

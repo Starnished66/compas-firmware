@@ -4373,3 +4373,28 @@ msgstr "%s · %d"
 #: src/ui/library/browse/gui_library_scan.c
 msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
 msgstr "Compás 1.6.5 giữ lại mọi nghệ sĩ, nghệ sĩ album và thể loại trong thẻ của bạn."
+
+msgid "Adaptive"
+msgstr "Thích ứng"
+
+msgid "Battery"
+msgstr "Pin"
+
+msgid "Case"
+msgstr "Hộp sạc"
+
+msgid "Noise Cancelling"
+msgstr "Chống ồn"
+
+msgid "ANC On"
+msgstr "Bật ANC"
+
+msgid "Transparency"
+msgstr "Xuyên âm"
+
+msgctxt "headset"
+msgid "Left"
+msgstr "Trái"
+
+msgid "Connect your %s to see their settings."
+msgstr "Kết nối %s để xem cài đặt."

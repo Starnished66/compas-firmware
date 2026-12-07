@@ -4584,3 +4584,36 @@ msgstr "%s · %d"
 #: src/ui/library/browse/gui_library_scan.c
 msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
 msgstr "Compás 1.6.5 сохраняет всех исполнителей, исполнителей альбома и все жанры из ваших тегов."
+
+msgid "Adaptive"
+msgstr "Адаптивный"
+
+msgid "Battery"
+msgstr "Аккумулятор"
+
+msgid "Case"
+msgstr "Футляр"
+
+msgid "Noise Cancelling"
+msgstr "Шумоподавление"
+
+msgid "ANC On"
+msgstr "ANC вкл."
+
+msgid "Transparency"
+msgstr "Прозрачность"
+
+msgctxt "headset"
+msgid "Off"
+msgstr "Выключено"
+
+msgctxt "headset"
+msgid "Left"
+msgstr "Левый"
+
+msgctxt "headset"
+msgid "Right"
+msgstr "Правый"
+
+msgid "Connect your %s to see their settings."
+msgstr "Подключите %s, чтобы увидеть их настройки."
