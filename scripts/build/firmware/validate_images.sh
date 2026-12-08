@@ -4,7 +4,7 @@
 # kernel/rootfs chunk chains and chain files exist and the image holds no record the player's OTA validator rejects.
 # r1.upt carries HiBy 2.0's ota_compatibility.in (since v1.6.1). HiBy boards: branding assets match the tracked
 # sources, the shipped player is the one in OUT_DIR and no file carries the build machine's paths or forbidden
-# words (the path rule is report-only except for r1, see check_no_build_paths below). R1: the Compas Bluetooth stack,
+# words. R1: the Compas Bluetooth stack,
 # not HiBy's stock one. V1: the player carries its board marker,
 # USB overlay and boot animation match the tracked assets, v1_md5.txt matches.
 # Usage: validate_images.sh OUT_DIR
@@ -206,16 +206,11 @@ check_bluetooth_stack() {
         echo "$label: bt_enable_aic.sh does not set the Bluetooth alias from bt_name" >&2; exit 1; }
 }
 
-# check_no_build_paths ROOT LABEL [ENFORCE]: no file, file name or symlink target of the rootfs carries the
-# build machine's home path, user or host name (see check_no_build_paths.py; unmodified HiBy vendor files are
-# pinned by hash; extra forbidden words come from an untracked local list). The forbidden words always fail.
-# TODO: the /home/ rule is enforced for r1 only. r3proii, r3ii_2025 and V1 still carry HiBy vendor files with
-# /home/ paths that vendor_home_paths.txt does not list yet (scripts/build/firmware/vendor_home_paths_pending.txt);
-# they are reported as warnings until those bases are rebuilt or their vendor files are pinned. Then drop ENFORCE.
+# check_no_build_paths ROOT LABEL: no file, file name or symlink target of the rootfs carries the build
+# machine's home path, user or host name (see check_no_build_paths.py; unmodified HiBy vendor files are pinned
+# by hash; extra forbidden words come from an untracked local list).
 check_no_build_paths() {
-    local mode=--warn-only
-    [[ ${3:-} != enforce ]] || mode=
-    python3 -I "$repo/scripts/build/firmware/check_no_build_paths.py" ${mode:+"$mode"} "$1" || {
+    python3 -I "$repo/scripts/build/firmware/check_no_build_paths.py" "$1" || {
         echo "$2: the image carries build machine paths or names" >&2; exit 1; }
 }
 
@@ -237,8 +232,8 @@ for board in r1 r3proii r3ii_2025; do
     cmp -- "$out/compas_player$suffix" "$root/usr/bin/compas_player"
     check_icons "$root"
     check_bluetooth_overlay "$root" "$board.upt"
-    enforce=; [[ $board != r1 ]] || { enforce=enforce; check_bluetooth_stack "$root" "$board.upt"; }
-    check_no_build_paths "$root" "$board.upt" $enforce
+    [[ $board != r1 ]] || check_bluetooth_stack "$root" "$board.upt"
+    check_no_build_paths "$root" "$board.upt"
     echo "$board.upt: branding assets, icon set, player, overlay daemons and build paths verified"
 done
 

@@ -133,10 +133,7 @@ Those words are not tracked: put them, one per line, in `~/.config/compas/forbid
 `<git dir>/info/forbidden-words` or the `COMPAS_FORBIDDEN_WORDS` environment variable (comma separated). Without such a
 list only the generic rule runs, so keep one on every machine that builds weekly images.
 
-TODO: the `/home/` rule is enforced for `r1` only. The r3proii, r3ii_2025 and V1 bases still carry HiBy vendor files
-with toolchain paths (`scripts/build/firmware/vendor_home_paths_pending.txt` lists them by hash); for those boards
-the findings are warnings. Pin the files or rebuild the bases, then drop `--warn-only` in `validate_images.sh`.
-The forbidden words always fail, on every board.
+Both rules apply to every board.
 
 Since v1.6.1 the R1 image carries the base's `ota_v0/ota_compatibility.in`, so HiBy 2.0 units install it and no
 separate compatibility image is needed. Players from v1.6.0 on accept the record in-app; older players reject it,

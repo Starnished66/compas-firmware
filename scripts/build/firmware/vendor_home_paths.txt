@@ -21,3 +21,16 @@ c85efa5dc0550d96797d61ebae7072ffeddef6a8cdf6cef314fdad6736001551  usr/lib/libfus
 
 # HiBy R1 1.8.b2 (the Compás R1 base keeps HiBy's 1.8.b2 userspace): byte-identical to that firmware's file.
 2e2f609ab6675c859d5de63693801e093aea104a748ea23d8f3f68a0b885859c  usr/bin/dmrd
+#
+# HiBy R3 Pro II, R3 II 2025 and TempoTec V1 bases (r3proii.upt, r3ii_2025.upt, v1-stock.upt):
+# byte-identical to the files in those images, confirmed 2026-12-07 against the v1.6.5 RC4 images.
+58dfc13879b56e42b2de3c9267e06e748596650ce7dbfabcaf2b15d137618afc  usr/bin/bluealsa
+17c473f2fc52b30a86fbbda90e283daac087e2db4cd0e0802577d046d1a34ee6  usr/bin/bluealsa-cli
+2d7b1ae01d4b930b7a8a976802a11fd9a203c0285dc8c0e33b6a6e8695ac0873  usr/bin/bt-adapter
+d485a3ccbf5af9c65efc1eaa8440739e59cc7d054202d99ce24cd28cd6f87c63  usr/bin/bt-connect
+b98354dea16bf5c50d4e611d8debc4a2767ba77610a0a3315a8cd888b19b49fe  usr/bin/bt-device
+0dcdf419f0e5a6bad479ed4b311164ea39a1df548f166155528358768acf65d7  usr/bin/bt-media
+2ca349b01d21cd40e7c8076abf5dbef16726f4093259d7e783926c2e33988b00  usr/bin/dmrd
+856ba6d297b1eb3c148e9cf7b9dad0a92fc96c9e6e04f918ed17e081fb04aa54  usr/bin/dmrd
+e8388e3cf4113bc1de280647af218c5f02046339e7accbfbc7557a5f74b5d439  usr/lib/libwpa_client.so
+fca69d1d8a32d654665e72a1c9b6306535e80eab450793b4801cd0895670c62d  usr/share/web/cgi-bin/list.cgi

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fail if a firmware root filesystem carries the build machine's paths or names.
 
-Usage: check_no_build_paths.py ROOT [--vendor-list FILE] [--forbidden-words FILE] [--warn-only]
+Usage: check_no_build_paths.py ROOT [--vendor-list FILE] [--forbidden-words FILE]
                                [--print-vendor-entries]
 
 Scanned: the bytes of every regular file (binaries included), every file and directory name, and the
@@ -18,9 +18,6 @@ target of every symbolic link.
       - <git dir>/info/forbidden-words (not tracked),
       - ~/.config/compas/forbidden-words.
     The matched word is masked in the report so the log does not repeat it.
---warn-only reports the `/home/` findings but exits 0 (TODO: used for the r3proii, r3ii_2025 and V1
-images until their bases are rebuilt without HiBy's /home/ vendor files; remove it then). Forbidden
-words always fail.
 --print-vendor-entries prints list lines for the files that only fail on the `/home/` rule, for a
 reviewer to confirm are unmodified vendor files before adding them.
 Exit status: 0 clean, 1 offending files, 2 usage error.
@@ -93,7 +90,7 @@ def mask(snippet: bytes, words: re.Pattern | None) -> bytes:
 
 
 def scan(root: pathlib.Path, vendor: dict, forbidden: list = ()):
-    """Return (offenders, vendor_only): offenders are (rel, kind, why, snippet), kind 'word' or 'home';
+    """Return (offenders, vendor_only): offenders are (rel, why, snippet);
     vendor_only are (rel, sha) of regular files that fail only on the /home/ rule."""
     words = re.compile(b"|".join(re.escape(w) for w in forbidden), re.I) if forbidden else None
     offenders, vendor_only = [], []
@@ -101,10 +98,10 @@ def scan(root: pathlib.Path, vendor: dict, forbidden: list = ()):
     def check_text(rel: str, text: bytes, what: str) -> bool:
         """Check a name or link target; True if it was an offender."""
         if words and (m := words.search(text)):
-            offenders.append((rel, "word", f"forbidden word in {what}", mask(text, words)))
+            offenders.append((rel, f"forbidden word in {what}", mask(text, words)))
             return True
         if what == "symlink target" and (m := HOME.search(text)):
-            offenders.append((rel, "home", "/home/ symlink target", text))
+            offenders.append((rel, "/home/ symlink target", text))
             return True
         return False
 
@@ -122,7 +119,7 @@ def scan(root: pathlib.Path, vendor: dict, forbidden: list = ()):
                 data = p.read_bytes()
                 if words and (m := words.search(data)):
                     lo = max(0, m.start() - 40)
-                    offenders.append((rel, "word", "forbidden word", mask(data[lo:m.end() + 60], words)))
+                    offenders.append((rel, "forbidden word", mask(data[lo:m.end() + 60], words)))
                     continue
                 m = HOME.search(data)
                 if not m:
@@ -131,7 +128,7 @@ def scan(root: pathlib.Path, vendor: dict, forbidden: list = ()):
                 if digest in vendor.get(rel, ()):
                     continue
                 vendor_only.append((rel, digest))
-                offenders.append((rel, "home", "/home/ build path", data[m.start():m.end() + 80]))
+                offenders.append((rel, "/home/ build path", data[m.start():m.end() + 80]))
     return offenders, vendor_only
 
 
@@ -140,7 +137,6 @@ def main() -> int:
     ap.add_argument("root", type=pathlib.Path)
     ap.add_argument("--vendor-list", type=pathlib.Path, default=DEFAULT_LIST)
     ap.add_argument("--forbidden-words", type=pathlib.Path)
-    ap.add_argument("--warn-only", action="store_true")
     ap.add_argument("--print-vendor-entries", action="store_true")
     args = ap.parse_args()
     if not args.root.is_dir():
@@ -154,17 +150,12 @@ def main() -> int:
         for rel, digest in vendor_only:
             print(f"{digest}  {rel}")
         return 0
-    failing = 0
-    for rel, kind, why, snippet in offenders:
+    for rel, why, snippet in offenders:
         text = re.sub(rb"[^\x20-\x7e]", b"?", snippet).decode()
-        soft = args.warn_only and kind == "home"
-        failing += not soft
-        print(f"build path check: {'warning: ' if soft else ''}/{rel}: {why}: ...{text}", file=sys.stderr)
-    if failing:
-        print(f"build path check: {failing} entr(ies) carry the build machine's paths or names", file=sys.stderr)
-        return 1
+        print(f"build path check: /{rel}: {why}: ...{text}", file=sys.stderr)
     if offenders:
-        print(f"build path check: {len(offenders)} /home/ finding(s) reported only (--warn-only)", file=sys.stderr)
+        print(f"build path check: {len(offenders)} entr(ies) carry the build machine's paths or names", file=sys.stderr)
+        return 1
     return 0
 
 
