@@ -1,0 +1,7 @@
+Soundstage quick-toggle icons
+
+soundstage.png and soundstage_s.png come from the Compás Soundstage plugin
+(compas-plugins, plugins/Soundstage/Soundstage/, added in a645f0a). They now
+ship with the player because Soundstage is built in.
+soundstage.png here is the theme2 icon recoloured to this set's light bt_dac
+palette; soundstage_s.png is the same as theme2's.
