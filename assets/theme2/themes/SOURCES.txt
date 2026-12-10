@@ -1,1 +1,2 @@
 Theme preview images (breeze_dark.png etc.) are Compas project screenshots/renders of the bundled themes (GPL-3.0); individual provenance was not recorded.
+White.theme (Breeze Light) and StarnishedSelection.theme, with their previews, are copies of the compas-plugins ThemeWhite and ThemeStarnishedSelection packages.
