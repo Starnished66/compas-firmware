@@ -4621,3 +4621,28 @@ msgstr "Derecho"
 
 msgid "Connect your %s to see their settings."
 msgstr "Conecta tus %s para ver sus ajustes."
+
+msgid "Check for updates automatically"
+msgstr "Buscar actualizaciones automáticamente"
+
+msgid "Compás update"
+msgstr "Actualización de Compás"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s está disponible."
+
+msgid "Plugin updates"
+msgstr "Actualizaciones de plugins"
+
+msgid "Update now"
+msgstr "Actualizar ahora"
+
+msgid "Updates are available for your plugins."
+msgstr "Hay actualizaciones disponibles para tus plugins."
+
+msgid "Shutdown/Sleep after"
+msgstr "Apagar/Dormir después de"
+
+msgid "Theme"
+msgstr "Tema"

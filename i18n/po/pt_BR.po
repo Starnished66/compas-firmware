@@ -4626,3 +4626,28 @@ msgstr "Direito"
 
 msgid "Connect your %s to see their settings."
 msgstr "Conecte seus %s para ver os ajustes."
+
+msgid "Check for updates automatically"
+msgstr "Verificar atualizações automaticamente"
+
+msgid "Compás update"
+msgstr "Atualização do Compás"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s está disponível."
+
+msgid "Plugin updates"
+msgstr "Atualizações de plugins"
+
+msgid "Update now"
+msgstr "Atualizar agora"
+
+msgid "Updates are available for your plugins."
+msgstr "Há atualizações disponíveis para seus plugins."
+
+msgid "Shutdown/Sleep after"
+msgstr "Desligar/Sono após"
+
+msgid "Theme"
+msgstr "Tema"

@@ -4575,3 +4575,28 @@ msgstr "Transparantie"
 
 msgid "Connect your %s to see their settings."
 msgstr "Verbind je %s om de instellingen te zien."
+
+msgid "Check for updates automatically"
+msgstr "Automatisch controleren op updates"
+
+msgid "Compás update"
+msgstr "Compás-update"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s is beschikbaar."
+
+msgid "Plugin updates"
+msgstr "Plugin-updates"
+
+msgid "Update now"
+msgstr "Nu bijwerken"
+
+msgid "Updates are available for your plugins."
+msgstr "Er zijn updates beschikbaar voor je plugins."
+
+msgid "Shutdown/Sleep after"
+msgstr "Uitschakelen/slaapstand na"
+
+msgid "Theme"
+msgstr "Thema"

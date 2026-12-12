@@ -4617,3 +4617,28 @@ msgstr "Правый"
 
 msgid "Connect your %s to see their settings."
 msgstr "Подключите %s, чтобы увидеть их настройки."
+
+msgid "Check for updates automatically"
+msgstr "Автоматически проверять обновления"
+
+msgid "Compás update"
+msgstr "Обновление Compás"
+
+#, c-format
+msgid "%s is available."
+msgstr "Доступно: %s."
+
+msgid "Plugin updates"
+msgstr "Обновления плагинов"
+
+msgid "Update now"
+msgstr "Обновить сейчас"
+
+msgid "Updates are available for your plugins."
+msgstr "Для ваших плагинов доступны обновления."
+
+msgid "Shutdown/Sleep after"
+msgstr "Выключение/сон через"
+
+msgid "Theme"
+msgstr "Тема"

@@ -4650,3 +4650,28 @@ msgstr "通透模式"
 
 msgid "Connect your %s to see their settings."
 msgstr "连接 %s 以查看其设置。"
+
+msgid "Check for updates automatically"
+msgstr "自动检查更新"
+
+msgid "Compás update"
+msgstr "Compás 更新"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s 现已可用。"
+
+msgid "Plugin updates"
+msgstr "插件更新"
+
+msgid "Update now"
+msgstr "立即更新"
+
+msgid "Updates are available for your plugins."
+msgstr "你的插件有可用更新。"
+
+msgid "Shutdown/Sleep after"
+msgstr "关机/睡眠延时"
+
+msgid "Theme"
+msgstr "主题"

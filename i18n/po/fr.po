@@ -4615,3 +4615,28 @@ msgstr "Transparence"
 
 msgid "Connect your %s to see their settings."
 msgstr "Connectez vos %s pour voir leurs réglages."
+
+msgid "Check for updates automatically"
+msgstr "Rechercher les mises à jour automatiquement"
+
+msgid "Compás update"
+msgstr "Mise à jour de Compás"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s est disponible."
+
+msgid "Plugin updates"
+msgstr "Mises à jour des plugins"
+
+msgid "Update now"
+msgstr "Mettre à jour maintenant"
+
+msgid "Updates are available for your plugins."
+msgstr "Des mises à jour sont disponibles pour vos plugins."
+
+msgid "Shutdown/Sleep after"
+msgstr "Éteindre/Veille après"
+
+msgid "Theme"
+msgstr "Thème"

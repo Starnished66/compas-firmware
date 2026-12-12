@@ -4394,3 +4394,28 @@ msgstr "外部音取り込み"
 
 msgid "Connect your %s to see their settings."
 msgstr "%sを接続すると設定が表示されます。"
+
+msgid "Check for updates automatically"
+msgstr "更新を自動的に確認"
+
+msgid "Compás update"
+msgstr "Compás の更新"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s が利用可能です。"
+
+msgid "Plugin updates"
+msgstr "プラグインの更新"
+
+msgid "Update now"
+msgstr "今すぐ更新"
+
+msgid "Updates are available for your plugins."
+msgstr "プラグインの更新があります。"
+
+msgid "Shutdown/Sleep after"
+msgstr "電源オフ/スリープまでの時間"
+
+msgid "Theme"
+msgstr "テーマ"

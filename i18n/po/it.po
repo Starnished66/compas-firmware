@@ -4627,3 +4627,28 @@ msgstr "Destro"
 
 msgid "Connect your %s to see their settings."
 msgstr "Collega i tuoi %s per vederne le impostazioni."
+
+msgid "Check for updates automatically"
+msgstr "Cerca aggiornamenti automaticamente"
+
+msgid "Compás update"
+msgstr "Aggiornamento di Compás"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s è disponibile."
+
+msgid "Plugin updates"
+msgstr "Aggiornamenti dei plugin"
+
+msgid "Update now"
+msgstr "Aggiorna ora"
+
+msgid "Updates are available for your plugins."
+msgstr "Sono disponibili aggiornamenti per i tuoi plugin."
+
+msgid "Shutdown/Sleep after"
+msgstr "Spegni/Standby dopo"
+
+msgid "Theme"
+msgstr "Tema"

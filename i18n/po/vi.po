@@ -4398,3 +4398,28 @@ msgstr "Trái"
 
 msgid "Connect your %s to see their settings."
 msgstr "Kết nối %s để xem cài đặt."
+
+msgid "Check for updates automatically"
+msgstr "Tự động kiểm tra cập nhật"
+
+msgid "Compás update"
+msgstr "Bản cập nhật Compás"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s đã có sẵn."
+
+msgid "Plugin updates"
+msgstr "Cập nhật plugin"
+
+msgid "Update now"
+msgstr "Cập nhật ngay"
+
+msgid "Updates are available for your plugins."
+msgstr "Có bản cập nhật cho plugin của bạn."
+
+msgid "Shutdown/Sleep after"
+msgstr "Tắt nguồn/Ngủ sau"
+
+msgid "Theme"
+msgstr "Chủ đề"

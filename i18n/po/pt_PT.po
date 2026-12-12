@@ -4590,3 +4590,28 @@ msgstr "Direito"
 
 msgid "Connect your %s to see their settings."
 msgstr "Ligue os %s para ver as definições."
+
+msgid "Check for updates automatically"
+msgstr "Procurar atualizações automaticamente"
+
+msgid "Compás update"
+msgstr "Atualização do Compás"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s está disponível."
+
+msgid "Plugin updates"
+msgstr "Atualizações de módulos"
+
+msgid "Update now"
+msgstr "Atualizar agora"
+
+msgid "Updates are available for your plugins."
+msgstr "Há atualizações disponíveis para os seus módulos."
+
+msgid "Shutdown/Sleep after"
+msgstr "Desligar/Suspender após"
+
+msgid "Theme"
+msgstr "Tema"

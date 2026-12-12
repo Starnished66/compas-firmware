@@ -4581,3 +4581,28 @@ msgstr "Pois"
 
 msgid "Connect your %s to see their settings."
 msgstr "Yhdistä %s nähdäksesi niiden asetukset."
+
+msgid "Check for updates automatically"
+msgstr "Tarkista päivitykset automaattisesti"
+
+msgid "Compás update"
+msgstr "Compás-päivitys"
+
+#, c-format
+msgid "%s is available."
+msgstr "%s on saatavilla."
+
+msgid "Plugin updates"
+msgstr "Liitännäispäivitykset"
+
+msgid "Update now"
+msgstr "Päivitä nyt"
+
+msgid "Updates are available for your plugins."
+msgstr "Liitännäisillesi on päivityksiä saatavilla."
+
+msgid "Shutdown/Sleep after"
+msgstr "Sammutus/lepotilaviive"
+
+msgid "Theme"
+msgstr "Teema"
