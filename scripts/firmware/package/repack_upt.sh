@@ -1429,6 +1429,17 @@ record_path.write_text(json.dumps(record, sort_keys=True, indent=2) + "\n")
 PY
 fi
 
+# Identify this firmware package even when it reuses the same player binary.
+if [[ $board == r1 ]]; then
+    python3 - "$work/root/etc/compas-build-id" <<'PYID'
+import pathlib, sys, uuid
+path = pathlib.Path(sys.argv[1])
+path.unlink(missing_ok=True)
+path.write_text(uuid.uuid4().hex)
+path.chmod(0o644)
+PYID
+fi
+
 mksquashfs "$work/root" "$work/new-rootfs.squashfs" \
     -comp lzo -all-root -noappend -no-xattrs >/dev/null
 

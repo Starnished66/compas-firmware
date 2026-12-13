@@ -29,9 +29,23 @@ PRIVATE_EARLY_SPLASH := src/bootloader/startup/early_splash.c
 PLAYER_EARLY_SPLASH_SRCS := \
 	$(PLAYER_DIR)/src/bootloader/display/fb_draw.c \
 	$(PLAYER_DIR)/src/bootloader/install/internal_storage.c \
+	$(PLAYER_DIR)/src/hardware/power/pmic_reg.c \
+	$(PLAYER_DIR)/src/hardware/input/input_device_utils.c \
 	$(PLAYER_DIR)/src/core/ui/display/startup_splash.c \
 	$(PLAYER_DIR)/src/core/ui/web/glyph5x7.c \
 	$(PLAYER_DIR)/lvgl/src/libs/tjpgd/tjpgd.c
+ifeq ($(BOARD),r1)
+EARLY_SPLASH_EXTRA_FLAGS := -I$(PLAYER_DIR)/tinfl
+PLAYER_EARLY_SPLASH_SRCS += \
+	$(PLAYER_DIR)/tinfl/miniz_tinfl.c \
+	src/bootloader/startup/charge_stamp.c \
+	$(PLAYER_DIR)/src/hardware/power/charge_boot.c \
+	$(PLAYER_DIR)/src/hardware/power/battery.c \
+	$(PLAYER_DIR)/src/hardware/power/charge_limiter.c \
+	$(PLAYER_DIR)/src/hardware/indicators/backlight.c \
+	src/bootloader/startup/charge_screen.c \
+	src/bootloader/startup/charge_draw.c
+endif
 EARLY_SPLASH_SRCS := $(PRIVATE_EARLY_SPLASH) $(PLAYER_EARLY_SPLASH_SRCS)
 BOOTLOADER_CFLAGS := -O2 -Wall -I$(PLAYER_DIR) -I$(PLAYER_DIR)/src/bootloader \
 	-I$(PLAYER_DIR)/src/core -I$(PLAYER_DIR)/src/bootloader/startup \
@@ -48,8 +62,8 @@ $(EARLY_SPLASH_BIN): FORCE $(PRIVATE_EARLY_SPLASH) Makefile | prepare-player
 	@mkdir -p $(dir $@)
 	@set -e; tmp="$@.tmp"; stripped="$@.strip.tmp"; \
 	  trap 'rm -f "$$tmp" "$$stripped"' EXIT; \
-	  $(CROSS_CC) $(TARGET_CPU_FLAGS) $(PATH_MAP_FLAGS) $(BOOTLOADER_CFLAGS) -static -no-pie \
-	    $(EARLY_SPLASH_SRCS) -Wl,--gc-sections -lm -o "$$tmp"; \
+	  $(CROSS_CC) $(TARGET_CPU_FLAGS) $(PATH_MAP_FLAGS) $(BOOTLOADER_CFLAGS) $(EARLY_SPLASH_EXTRA_FLAGS) -static -no-pie \
+	    $(EARLY_SPLASH_SRCS) -Wl,--gc-sections -lm -lpthread -o "$$tmp"; \
 	  $(CROSS_STRIP) -s -o "$$stripped" "$$tmp"; \
 	  chmod 0755 "$$stripped"; mv -f "$$stripped" "$@"
 	@echo "Standalone Compás early splash ready: $@"
