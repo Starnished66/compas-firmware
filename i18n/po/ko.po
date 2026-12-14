@@ -249,20 +249,8 @@ msgstr "차량 모드"
 msgid "Plugins"
 msgstr "플러그인"
 
-msgid "Page %d of %d"
-msgstr "%d / %d 페이지"
-
-msgid "Go to page"
-msgstr "페이지로 이동"
-
 msgid "Cancel"
 msgstr "취소"
-
-msgid "Previous"
-msgstr "이전"
-
-msgid "Next"
-msgstr "다음"
 
 msgid "Folder too large to index (tap Back)"
 msgstr "폴더가 너무 커서 색인할 수 없습니다 (뒤로 누르기)"
@@ -806,9 +794,6 @@ msgstr[0] "여기에 %d개 항목 붙여넣기"
 
 msgid "Select"
 msgstr "선택"
-
-msgid "Hide hidden files"
-msgstr "숨김 파일 숨기기"
 
 msgid "Show hidden files"
 msgstr "숨김 파일 표시"
@@ -4415,9 +4400,6 @@ msgstr "라이브러리 업데이트 필요"
 
 msgid "This version of Compás uses a newer library format."
 msgstr "이 버전의 Compás는 더 새로운 라이브러리 형식을 사용합니다."
-
-msgid "Update the library to apply it. You can keep listening while it updates. This may take a while."
-msgstr "적용하려면 라이브러리를 업데이트하세요. 업데이트 중에도 계속 들을 수 있습니다. 시간이 걸릴 수 있습니다."
 
 msgid "Active"
 msgstr "활성"
