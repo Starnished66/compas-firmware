@@ -4419,3 +4419,32 @@ msgstr "電源オフ/スリープまでの時間"
 
 msgid "Theme"
 msgstr "テーマ"
+
+msgid "Balance"
+msgstr "バランス"
+
+#, c-format
+msgid "L %d"
+msgstr "左 %d"
+
+#, c-format
+msgid "R %d"
+msgstr "右 %d"
+
+msgid "Line out"
+msgstr "ライン出力"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "アンプやパワードスピーカー向けにヘッドホン出力を最大レベルに固定します。音量ボタンでは変更されません。オフにするまで維持され、再起動後やBluetooth・USBから戻った後も有効のままです。"
+
+msgid "Turn on line out?"
+msgstr "ライン出力をオンにしますか？"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "ライン出力は最大音量で再生されます。オンにする前にヘッドホンを外してください。"
+
+msgid "Turn on"
+msgstr "オンにする"
+
+msgid "Line out is on"
+msgstr "ライン出力がオンです"

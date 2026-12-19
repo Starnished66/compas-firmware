@@ -4588,3 +4588,32 @@ msgstr "Ausschalten/Ruhezustand nach"
 
 msgid "Theme"
 msgstr "Design"
+
+msgid "Balance"
+msgstr "Balance"
+
+#, c-format
+msgid "L %d"
+msgstr "L %d"
+
+#, c-format
+msgid "R %d"
+msgstr "R %d"
+
+msgid "Line out"
+msgstr "Line-Out"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "Hält den Kopfhörerausgang für Verstärker oder Aktivlautsprecher auf voller Lautstärke. Die Lautstärketasten ändern sie nicht. Bleibt aktiv, bis es ausgeschaltet wird, auch nach einem Neustart oder nach Rückkehr von Bluetooth oder USB."
+
+msgid "Turn on line out?"
+msgstr "Line-Out einschalten?"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "Line-Out spielt mit voller Lautstärke. Ziehe deine Kopfhörer ab, bevor du es einschaltest."
+
+msgid "Turn on"
+msgstr "Einschalten"
+
+msgid "Line out is on"
+msgstr "Line-Out ist ein"

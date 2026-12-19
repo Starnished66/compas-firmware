@@ -4675,3 +4675,32 @@ msgstr "关机/睡眠延时"
 
 msgid "Theme"
 msgstr "主题"
+
+msgid "Balance"
+msgstr "声道平衡"
+
+#, c-format
+msgid "L %d"
+msgstr "左 %d"
+
+#, c-format
+msgid "R %d"
+msgstr "右 %d"
+
+msgid "Line out"
+msgstr "线路输出"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "将耳机输出保持在最大电平，以连接功放或有源音箱。音量键不会改变该电平。关闭前会一直保持开启，重启或从蓝牙、USB切回后也同样如此。"
+
+msgid "Turn on line out?"
+msgstr "开启线路输出？"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "线路输出会以最大音量播放。开启前请先拔下耳机。"
+
+msgid "Turn on"
+msgstr "开启"
+
+msgid "Line out is on"
+msgstr "线路输出已开启"

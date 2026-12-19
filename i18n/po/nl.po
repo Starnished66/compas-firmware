@@ -4600,3 +4600,32 @@ msgstr "Uitschakelen/slaapstand na"
 
 msgid "Theme"
 msgstr "Thema"
+
+msgid "Balance"
+msgstr "Balans"
+
+#, c-format
+msgid "L %d"
+msgstr "L %d"
+
+#, c-format
+msgid "R %d"
+msgstr "R %d"
+
+msgid "Line out"
+msgstr "Lijnuitgang"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "Houdt de koptelefoonuitgang op maximaal niveau voor een versterker of actieve luidsprekers. De volumeknoppen veranderen dit niet. Blijft aan tot je dit uitzet, ook na herstarten of terugschakelen vanaf Bluetooth of USB."
+
+msgid "Turn on line out?"
+msgstr "Lijnuitgang inschakelen?"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "Lijnuitgang speelt op maximaal volume. Koppel je koptelefoon los voordat je dit inschakelt."
+
+msgid "Turn on"
+msgstr "Inschakelen"
+
+msgid "Line out is on"
+msgstr "Lijnuitgang is aan"

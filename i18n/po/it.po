@@ -4652,3 +4652,32 @@ msgstr "Spegni/Standby dopo"
 
 msgid "Theme"
 msgstr "Tema"
+
+msgid "Balance"
+msgstr "Bilanciamento"
+
+#, c-format
+msgid "L %d"
+msgstr "S %d"
+
+#, c-format
+msgid "R %d"
+msgstr "D %d"
+
+msgid "Line out"
+msgstr "Uscita linea"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "Mantiene l'uscita cuffie al livello massimo per un amplificatore o diffusori attivi. I tasti volume non la modificano. Resta attiva finché non viene disattivata, anche dopo un riavvio o al ritorno da Bluetooth o USB."
+
+msgid "Turn on line out?"
+msgstr "Attivare l'uscita linea?"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "L'uscita linea riproduce al volume massimo. Scollega le cuffie prima di attivarla."
+
+msgid "Turn on"
+msgstr "Attiva"
+
+msgid "Line out is on"
+msgstr "Uscita linea attiva"

@@ -4423,3 +4423,32 @@ msgstr "Tắt nguồn/Ngủ sau"
 
 msgid "Theme"
 msgstr "Chủ đề"
+
+msgid "Balance"
+msgstr "Cân bằng"
+
+#, c-format
+msgid "L %d"
+msgstr "T %d"
+
+#, c-format
+msgid "R %d"
+msgstr "P %d"
+
+msgid "Line out"
+msgstr "Ngõ ra tuyến tính"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "Giữ ngõ ra tai nghe ở mức tối đa cho bộ khuếch đại hoặc loa chủ động. Các nút âm lượng không làm thay đổi mức này. Vẫn bật cho đến khi tắt, kể cả sau khi khởi động lại hoặc chuyển lại từ Bluetooth hay USB."
+
+msgid "Turn on line out?"
+msgstr "Bật ngõ ra tuyến tính?"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "Ngõ ra tuyến tính phát ở mức âm lượng tối đa. Hãy rút tai nghe trước khi bật."
+
+msgid "Turn on"
+msgstr "Bật"
+
+msgid "Line out is on"
+msgstr "Ngõ ra tuyến tính đang bật"

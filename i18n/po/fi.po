@@ -4606,3 +4606,32 @@ msgstr "Sammutus/lepotilaviive"
 
 msgid "Theme"
 msgstr "Teema"
+
+msgid "Balance"
+msgstr "Tasapaino"
+
+#, c-format
+msgid "L %d"
+msgstr "V %d"
+
+#, c-format
+msgid "R %d"
+msgstr "O %d"
+
+msgid "Line out"
+msgstr "Linjalähtö"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "Pitää kuulokelähdön täydellä tasolla vahvistinta tai aktiivikaiuttimia varten. Äänenvoimakkuuspainikkeet eivät muuta sitä. Pysyy käytössä, kunnes se kytketään pois, myös uudelleenkäynnistyksen tai Bluetoothista tai USB:stä paluun jälkeen."
+
+msgid "Turn on line out?"
+msgstr "Otetaanko linjalähtö käyttöön?"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "Linjalähtö soi täydellä äänenvoimakkuudella. Irrota kuulokkeet ennen sen käyttöönottoa."
+
+msgid "Turn on"
+msgstr "Ota käyttöön"
+
+msgid "Line out is on"
+msgstr "Linjalähtö on käytössä"

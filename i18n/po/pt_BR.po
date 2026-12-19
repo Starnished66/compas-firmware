@@ -4651,3 +4651,32 @@ msgstr "Desligar/Sono após"
 
 msgid "Theme"
 msgstr "Tema"
+
+msgid "Balance"
+msgstr "Balanço"
+
+#, c-format
+msgid "L %d"
+msgstr "E %d"
+
+#, c-format
+msgid "R %d"
+msgstr "D %d"
+
+msgid "Line out"
+msgstr "Saída de linha"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "Mantém a saída de fones no nível máximo para um amplificador ou caixas ativas. Os botões de volume não a alteram. Permanece ligada até ser desligada, mesmo após reiniciar ou voltar do Bluetooth ou USB."
+
+msgid "Turn on line out?"
+msgstr "Ligar saída de linha?"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "A saída de linha toca no volume máximo. Desconecte seus fones antes de ligá-la."
+
+msgid "Turn on"
+msgstr "Ligar"
+
+msgid "Line out is on"
+msgstr "Saída de linha está ligada"

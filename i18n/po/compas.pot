@@ -4429,3 +4429,32 @@ msgstr ""
 #: src/ui/library/browse/gui_library_scan.c
 msgid "Compás 1.6.5 keeps every artist, album artist and genre in your tags."
 msgstr ""
+
+msgid "Balance"
+msgstr ""
+
+#, c-format
+msgid "L %d"
+msgstr ""
+
+#, c-format
+msgid "R %d"
+msgstr ""
+
+msgid "Line out"
+msgstr ""
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr ""
+
+msgid "Turn on line out?"
+msgstr ""
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr ""
+
+msgid "Turn on"
+msgstr ""
+
+msgid "Line out is on"
+msgstr ""

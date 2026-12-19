@@ -4530,3 +4530,32 @@ msgstr "종료/절전까지"
 
 msgid "Theme"
 msgstr "테마"
+
+msgid "Balance"
+msgstr "밸런스"
+
+#, c-format
+msgid "L %d"
+msgstr "좌 %d"
+
+#, c-format
+msgid "R %d"
+msgstr "우 %d"
+
+msgid "Line out"
+msgstr "라인 출력"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "앰프나 액티브 스피커를 위해 헤드폰 출력을 최대 레벨로 고정합니다. 볼륨 버튼으로 변경되지 않습니다. 끌 때까지 유지되며, 재시작 후나 Bluetooth 또는 USB에서 돌아온 뒤에도 유지됩니다."
+
+msgid "Turn on line out?"
+msgstr "라인 출력을 켤까요?"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "라인 출력은 최대 볼륨으로 재생됩니다. 켜기 전에 헤드폰을 분리하세요."
+
+msgid "Turn on"
+msgstr "켜기"
+
+msgid "Line out is on"
+msgstr "라인 출력이 켜져 있습니다"

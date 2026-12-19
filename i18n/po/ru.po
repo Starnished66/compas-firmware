@@ -4642,3 +4642,32 @@ msgstr "Выключение/сон через"
 
 msgid "Theme"
 msgstr "Тема"
+
+msgid "Balance"
+msgstr "Баланс"
+
+#, c-format
+msgid "L %d"
+msgstr "Л %d"
+
+#, c-format
+msgid "R %d"
+msgstr "П %d"
+
+msgid "Line out"
+msgstr "Линейный выход"
+
+msgid "Holds the headphone output at full level for an amplifier or powered speakers. The volume buttons don't change it. Stays on until turned off, even after a restart or switching back from Bluetooth or USB."
+msgstr "Удерживает выход на наушники на максимальном уровне для усилителя или активных колонок. Кнопки громкости его не меняют. Остается включенным до отключения, даже после перезагрузки или возврата с Bluetooth или USB."
+
+msgid "Turn on line out?"
+msgstr "Включить линейный выход?"
+
+msgid "Line out plays at full volume. Unplug your headphones before turning it on."
+msgstr "Линейный выход играет на полной громкости. Отключите наушники перед включением."
+
+msgid "Turn on"
+msgstr "Включить"
+
+msgid "Line out is on"
+msgstr "Линейный выход включен"
