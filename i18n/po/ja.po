@@ -4448,3 +4448,9 @@ msgstr "オンにする"
 
 msgid "Line out is on"
 msgstr "ライン出力がオンです"
+
+msgid "Brightness slider"
+msgstr "明るさスライダー"
+
+msgid "Lyrics follow album art"
+msgstr "歌詞もアートワークに合わせる"

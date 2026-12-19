@@ -4681,3 +4681,9 @@ msgstr "Attiva"
 
 msgid "Line out is on"
 msgstr "Uscita linea attiva"
+
+msgid "Brightness slider"
+msgstr "Cursore della luminosità"
+
+msgid "Lyrics follow album art"
+msgstr "I testi seguono la copertina"

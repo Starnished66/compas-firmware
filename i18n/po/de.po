@@ -4617,3 +4617,9 @@ msgstr "Einschalten"
 
 msgid "Line out is on"
 msgstr "Line-Out ist ein"
+
+msgid "Brightness slider"
+msgstr "Helligkeitsregler"
+
+msgid "Lyrics follow album art"
+msgstr "Songtexte folgen dem Albumcover"

@@ -4635,3 +4635,9 @@ msgstr "Ota käyttöön"
 
 msgid "Line out is on"
 msgstr "Linjalähtö on käytössä"
+
+msgid "Brightness slider"
+msgstr "Kirkkauden liukusäädin"
+
+msgid "Lyrics follow album art"
+msgstr "Sanoitukset seuraavat kansikuvaa"

@@ -4648,3 +4648,9 @@ msgstr "Увімкнути"
 
 msgid "Line out is on"
 msgstr "Лінійний вихід увімкнено"
+
+msgid "Brightness slider"
+msgstr "Повзунок яскравості"
+
+msgid "Lyrics follow album art"
+msgstr "Текст пісні відповідає обкладинці"

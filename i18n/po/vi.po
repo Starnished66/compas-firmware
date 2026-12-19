@@ -4452,3 +4452,9 @@ msgstr "Bật"
 
 msgid "Line out is on"
 msgstr "Ngõ ra tuyến tính đang bật"
+
+msgid "Brightness slider"
+msgstr "Thanh trượt độ sáng"
+
+msgid "Lyrics follow album art"
+msgstr "Lời bài hát theo ảnh bìa album"

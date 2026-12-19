@@ -4629,3 +4629,9 @@ msgstr "Inschakelen"
 
 msgid "Line out is on"
 msgstr "Lijnuitgang is aan"
+
+msgid "Brightness slider"
+msgstr "Helderheidsschuifregelaar"
+
+msgid "Lyrics follow album art"
+msgstr "Songteksten volgen albumhoes"

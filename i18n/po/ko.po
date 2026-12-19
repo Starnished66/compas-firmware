@@ -4559,3 +4559,9 @@ msgstr "켜기"
 
 msgid "Line out is on"
 msgstr "라인 출력이 켜져 있습니다"
+
+msgid "Brightness slider"
+msgstr "밝기 슬라이더"
+
+msgid "Lyrics follow album art"
+msgstr "가사도 앨범 아트에 맞추기"

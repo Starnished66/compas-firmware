@@ -4458,3 +4458,9 @@ msgstr ""
 
 msgid "Line out is on"
 msgstr ""
+
+msgid "Brightness slider"
+msgstr ""
+
+msgid "Lyrics follow album art"
+msgstr ""

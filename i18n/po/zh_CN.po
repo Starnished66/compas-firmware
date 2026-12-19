@@ -4704,3 +4704,9 @@ msgstr "开启"
 
 msgid "Line out is on"
 msgstr "线路输出已开启"
+
+msgid "Brightness slider"
+msgstr "亮度滑块"
+
+msgid "Lyrics follow album art"
+msgstr "歌词跟随专辑封面"

@@ -4669,3 +4669,9 @@ msgstr "Activer"
 
 msgid "Line out is on"
 msgstr "La sortie ligne est activée"
+
+msgid "Brightness slider"
+msgstr "Curseur de luminosité"
+
+msgid "Lyrics follow album art"
+msgstr "Paroles selon la pochette"

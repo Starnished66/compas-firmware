@@ -4644,3 +4644,9 @@ msgstr "Ligar"
 
 msgid "Line out is on"
 msgstr "A saída de linha está ligada"
+
+msgid "Brightness slider"
+msgstr "Controlo deslizante do brilho"
+
+msgid "Lyrics follow album art"
+msgstr "Letras acompanham a capa"
