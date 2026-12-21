@@ -4699,3 +4699,6 @@ msgstr "No se puede usar esta carpeta"
 
 msgid "Paused by a plugin"
 msgstr "En pausa por un plugin"
+
+msgid "Update this folder"
+msgstr "Actualizar esta carpeta"

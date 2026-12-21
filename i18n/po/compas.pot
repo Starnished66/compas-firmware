@@ -4482,3 +4482,6 @@ msgstr ""
 
 msgid "Paused by a plugin"
 msgstr ""
+
+msgid "Update this folder"
+msgstr ""
