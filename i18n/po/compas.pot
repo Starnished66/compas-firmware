@@ -4464,3 +4464,24 @@ msgstr ""
 
 msgid "Lyrics follow album art"
 msgstr ""
+
+msgid "Set as Files root"
+msgstr ""
+
+msgid "Files root"
+msgstr ""
+
+msgid "Reset Files root?"
+msgstr ""
+
+msgid "Files opens at the SD card again."
+msgstr ""
+
+msgid "Cannot use this folder"
+msgstr ""
+
+msgid "Wake screen with any key"
+msgstr ""
+
+msgid "Paused by a plugin"
+msgstr ""

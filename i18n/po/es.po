@@ -4681,3 +4681,24 @@ msgstr "Control deslizante de brillo"
 
 msgid "Lyrics follow album art"
 msgstr "La letra sigue la carátula"
+
+msgid "Set as Files root"
+msgstr "Usar como raíz de Archivos"
+
+msgid "Files root"
+msgstr "Raíz de Archivos"
+
+msgid "Reset Files root?"
+msgstr "¿Restablecer la raíz de Archivos?"
+
+msgid "Files opens at the SD card again."
+msgstr "Archivos se abrirá de nuevo en la tarjeta SD."
+
+msgid "Cannot use this folder"
+msgstr "No se puede usar esta carpeta"
+
+msgid "Wake screen with any key"
+msgstr "Despertar la pantalla con cualquier tecla"
+
+msgid "Paused by a plugin"
+msgstr "En pausa por un plugin"
