@@ -4697,8 +4697,5 @@ msgstr "Archivos se abrirá de nuevo en la tarjeta SD."
 msgid "Cannot use this folder"
 msgstr "No se puede usar esta carpeta"
 
-msgid "Wake screen with any key"
-msgstr "Despertar la pantalla con cualquier tecla"
-
 msgid "Paused by a plugin"
 msgstr "En pausa por un plugin"

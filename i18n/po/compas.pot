@@ -4480,8 +4480,5 @@ msgstr ""
 msgid "Cannot use this folder"
 msgstr ""
 
-msgid "Wake screen with any key"
-msgstr ""
-
 msgid "Paused by a plugin"
 msgstr ""
