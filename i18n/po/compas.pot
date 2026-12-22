@@ -4485,3 +4485,6 @@ msgstr ""
 
 msgid "Update this folder"
 msgstr ""
+
+msgid "Update after card changes"
+msgstr ""

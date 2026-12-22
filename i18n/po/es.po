@@ -4702,3 +4702,6 @@ msgstr "En pausa por un plugin"
 
 msgid "Update this folder"
 msgstr "Actualizar esta carpeta"
+
+msgid "Update after card changes"
+msgstr "Actualizar tras cambios en la tarjeta"
