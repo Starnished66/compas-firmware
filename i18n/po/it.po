@@ -2901,8 +2901,8 @@ msgstr "Gesti e orientamento"
 msgid "Display"
 msgstr "Schermo"
 
-msgid "Charge limit (85%)"
-msgstr "Limite di carica (85%)"
+msgid "Charge limit"
+msgstr "Limite di carica"
 
 msgid "Safe charging (500mA)"
 msgstr "Ricarica sicura (500mA)"

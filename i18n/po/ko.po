@@ -2778,8 +2778,8 @@ msgstr "제스처 및 화면 방향"
 msgid "Display"
 msgstr "디스플레이"
 
-msgid "Charge limit (85%)"
-msgstr "충전 제한 (85%)"
+msgid "Charge limit"
+msgstr "충전 제한"
 
 msgid "Safe charging (500mA)"
 msgstr "안전 충전 (500mA)"

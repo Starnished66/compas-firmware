@@ -2930,7 +2930,7 @@ msgstr ""
 msgid "Display"
 msgstr ""
 
-msgid "Charge limit (85%)"
+msgid "Charge limit"
 msgstr ""
 
 msgid "Safe charging (500mA)"

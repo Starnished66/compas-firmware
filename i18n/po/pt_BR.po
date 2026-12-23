@@ -2900,8 +2900,8 @@ msgstr "Gestos e orientação"
 msgid "Display"
 msgstr "Tela"
 
-msgid "Charge limit (85%)"
-msgstr "Limite de carga (85%)"
+msgid "Charge limit"
+msgstr "Limite de carga"
 
 msgid "Safe charging (500mA)"
 msgstr "Carga segura (500mA)"

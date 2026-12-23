@@ -2717,8 +2717,8 @@ msgstr "Cử chỉ và hướng màn hình"
 msgid "Display"
 msgstr "Màn hình"
 
-msgid "Charge limit (85%)"
-msgstr "Giới hạn sạc (85%)"
+msgid "Charge limit"
+msgstr "Giới hạn sạc"
 
 msgid "Safe charging (500mA)"
 msgstr "Sạc an toàn (500mA)"

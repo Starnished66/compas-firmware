@@ -2872,8 +2872,8 @@ msgstr "Жести та орієнтація"
 msgid "Display"
 msgstr "Дисплей"
 
-msgid "Charge limit (85%)"
-msgstr "Обмеження заряду (85%)"
+msgid "Charge limit"
+msgstr "Обмеження заряду"
 
 msgid "Safe charging (500mA)"
 msgstr "Безпечне заряджання (500 мА)"

@@ -2915,8 +2915,8 @@ msgstr "手势与方向"
 msgid "Display"
 msgstr "显示"
 
-msgid "Charge limit (85%)"
-msgstr "充电上限（85%）"
+msgid "Charge limit"
+msgstr "充电上限"
 
 msgid "Safe charging (500mA)"
 msgstr "安全充电（500mA）"

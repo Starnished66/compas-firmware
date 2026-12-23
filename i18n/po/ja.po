@@ -2717,8 +2717,8 @@ msgstr "ジェスチャーと向き"
 msgid "Display"
 msgstr "ディスプレイ"
 
-msgid "Charge limit (85%)"
-msgstr "充電上限（85%）"
+msgid "Charge limit"
+msgstr "充電上限"
 
 msgid "Safe charging (500mA)"
 msgstr "安全充電（500mA）"

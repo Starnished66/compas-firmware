@@ -25,17 +25,20 @@ static long long milliseconds(void) {
     return (long long)ts.tv_sec * 1000 + ts.tv_nsec / 1000000;
 }
 
-static bool saved_limit(void) {
+/* The player's charge limit in percent, 0 when off. */
+static int saved_limit(void) {
     FILE *f = fopen(SETTINGS_FILE_PATH, "r");
-    if (!f) return false;
+    if (!f) return 0;
     char line[256];
     bool enabled = false;
+    int percent = CHARGE_LIMIT_VOLTAGE_PERCENT;
     while (fgets(line, sizeof(line), f)) {
         int value;
         if (sscanf(line, "charge_limiter_enabled=%d", &value) == 1) enabled = value != 0;
+        else if (sscanf(line, "charge_limit_percent=%d", &value) == 1 && (value == 80 || value == 90)) percent = value;
     }
     fclose(f);
-    return enabled;
+    return enabled ? percent : 0;
 }
 
 static int open_keys(void) {
@@ -70,7 +73,7 @@ void charge_screen_run(void) {
     if (down < 0 || level < 0) goto done;
     pixels = malloc(480 * 800 * sizeof(*pixels));
     if (!pixels) goto done;
-    bool limit = saved_limit();
+    int limit = saved_limit();
     charge_limiter_poll(limit, true);
     if (!charge_draw(pixels, level)) goto done;
     fb_draw_blit_rgb565(pixels, 480, 800, 480);
@@ -91,6 +94,7 @@ void charge_screen_run(void) {
             if (power == BATTERY_EXTERNAL_POWER_DISCONNECTED) {
                 if (unplugged < 0) unplugged = now;
                 if (now - unplugged >= 6000) {
+                    charge_limiter_set_powering_off(true);
                     (void)charge_boot_mark_off();
                     sync();
                     reboot(RB_POWER_OFF);

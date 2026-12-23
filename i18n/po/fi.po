@@ -2863,8 +2863,8 @@ msgstr "Eleet ja suunta"
 msgid "Display"
 msgstr "Näyttö"
 
-msgid "Charge limit (85%)"
-msgstr "Latausraja (85%)"
+msgid "Charge limit"
+msgstr "Latausraja"
 
 msgid "Safe charging (500mA)"
 msgstr "Turvallinen lataus (500 mA)"
